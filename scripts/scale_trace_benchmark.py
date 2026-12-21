@@ -17,7 +17,7 @@ import tracemalloc
 def generate(path: Path, requests: int, spans_per_request: int, services: int) -> dict:
     if not (1 <= requests <= 10_000_000 and 2 <= spans_per_request <= 32):
         raise ValueError("requests must be 1..10M and spans per request 2..32")
-    if not (2 <= services <= spans_per_request and True):
+    if not (2 <= services <= spans_per_request ):
         raise ValueError("invalid services")
     path.parent.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha256()
@@ -42,7 +42,8 @@ def generate(path: Path, requests: int, spans_per_request: int, services: int) -
                 obj = {"id": f"{trace_id}-s{span_index}", "time_ns": start_ns,
                        "kind": "service_span", "source": "synthetic_benchmark",
                        "fields": fields}
-                line = (json.dumps(obj, separators=(",", ":"), sort_keys=True) + "\n").encode()
+                line = (json.dumps(obj, separators=(",", ":"), sort_keys=True) + "
+").encode()
                 out.write(line)
                 digest.update(line)
                 bytes_written += len(line)
@@ -78,18 +79,26 @@ def validate_stream(path: Path, *, expected_spans: int, spans_per_request: int, 
                 span_num = int(fields["span_id"][1:])
                 if trace_num < last_trace or (trace_num == last_trace and span_num != last_span + 1):
                     raise ValueError("records not in expected sequential order")
-                if trace_num > last_trace and last_trace >= 0 and last_span != spans_per_request - 1:\n                    raise ValueError("previous trace ended early")\n                if trace_num > last_trace and span_num != 0:
+                if trace_num > last_trace and last_trace >= 0 and last_span != spans_per_request - 1:
+                    raise ValueError("previous trace ended early")
+                if trace_num > last_trace and span_num != 0:
                     raise ValueError("trace must start with root")
-                if span_num >= spans_per_request:\n                    raise ValueError("span index exceeds configured shape")\n                if trace_num > last_trace + 1:
+                if span_num >= spans_per_request:
+                    raise ValueError("span index exceeds configured shape")
+                if trace_num > last_trace + 1:
                     raise ValueError("missing trace")
-                if fields["service"] != f"svc-{span_num % int(os.environ.get('TRACEROOT_BENCH_SERVICES', '8'))}":
-                    # Optional extra check is skipped by default when service count is not 8.
-                    pass
+                if fields["service"] != f"svc-{span_num % services}":
+                    raise ValueError("unexpected service label")
+                expected_parent = f"s{span_num - 1}" if span_num else None
+                if fields.get("parent_span_id") != expected_parent:
+                    raise ValueError("invalid span parent")
                 if obj["time_ns"] < 0 or fields["duration_ms"] < 0:
                     raise ValueError("invalid time")
                 last_trace, last_span = trace_num, span_num
                 counts += 1
-        if counts and last_span != spans_per_request - 1:\n            raise ValueError("final trace ended early")\n        if counts != expected_spans:
+        if counts and last_span != spans_per_request - 1:
+            raise ValueError("final trace ended early")
+        if counts != expected_spans:
             raise ValueError(f"expected {expected_spans} spans, got {counts}")
         _, peak = tracemalloc.get_traced_memory()
     finally:
@@ -105,7 +114,8 @@ def run(output: Path, *, requests: int, spans_per_request: int, services: int) -
     output.mkdir(parents=True, exist_ok=True)
     data_path = output / "synthetic-spans.jsonl"
     generation = generate(data_path, requests, spans_per_request, services)
-    validation = validate_stream(data_path, expected_spans=generation["synthetic_spans"],\n                                 spans_per_request=spans_per_request, services=services)
+    validation = validate_stream(data_path, expected_spans=generation["synthetic_spans"],
+                                 spans_per_request=spans_per_request, services=services)
     if generation["sha256"] != validation["sha256"]:
         raise RuntimeError("SHA-256 mismatch")
     result = {"benchmark_type": "synthetic_streaming_scale_only",
@@ -116,7 +126,8 @@ def run(output: Path, *, requests: int, spans_per_request: int, services: int) -
                          "tracemalloc excludes file cache and some native allocations.",
                          "Single-host sequential-chain shape, not distributed fan-out.",
                          "Full analyzer still has its independent 8 MB input limit."]}
-    (output / "report.json").write_text(json.dumps(result, indent=2) + "\n")
+    (output / "report.json").write_text(json.dumps(result, indent=2) + "
+")
     return result
 
 
