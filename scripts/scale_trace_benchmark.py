@@ -42,7 +42,7 @@ def generate(path: Path, requests: int, spans_per_request: int, services: int) -
                 obj = {"id": f"{trace_id}-s{span_index}", "time_ns": start_ns,
                        "kind": "service_span", "source": "synthetic_benchmark",
                        "fields": fields}
-                line = (json.dumps(obj, separators=(",", ":"), sort_keys=True) + "\\n").encode()
+                line = (json.dumps(obj, separators=(",", ":"), sort_keys=True) + "\n").encode()
                 out.write(line)
                 digest.update(line)
                 bytes_written += len(line)
@@ -125,7 +125,7 @@ def run(output: Path, *, requests: int, spans_per_request: int, services: int) -
                          "tracemalloc excludes file cache and some native allocations.",
                          "Single-host sequential-chain shape, not distributed fan-out.",
                          "Full analyzer still has its independent 8 MB input limit."]}
-    (output / "report.json").write_text(json.dumps(result, indent=2) + "\\n")
+    (output / "report.json").write_text(json.dumps(result, indent=2) + "\n")
     return result
 
 
