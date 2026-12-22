@@ -1,0 +1,12 @@
+{
+  "fault_episodes": 1000,
+  "control_episodes": 250,
+  "correct_localizations": 1000,
+  "detected_faults": 1000,
+  "false_alarms": 0,
+  "inclusive_baseline_correct": 130,
+  "abstentions": 0,
+  "scope": "randomized injected delays, 3 baseline + 3 candidate real HTTP requests per episode, same local process, no independent host trials",
+  "seed": 714991,
+  "legacy_stream_parity_cases": 1250
+}

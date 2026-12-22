@@ -1,0 +1,35 @@
+{
+  "root_requests": 7500,
+  "seconds": 63.63210487699871,
+  "requests_per_second": 117.8650307812,
+  "p99_ms": 125.270386,
+  "scope": "eight distinct local service processes, shared host monotonic clock, not cross-host; randomized sleep and synchronous CPU injections",
+  "service_pids": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "spans": 60000,
+  "results": {
+    "delay": {
+      "episodes": 500,
+      "correct": 468,
+      "flagged": 468
+    },
+    "cpu": {
+      "episodes": 500,
+      "correct": 396,
+      "flagged": 399
+    },
+    "control": {
+      "episodes": 250,
+      "correct": 208,
+      "flagged": 42
+    }
+  }
+}

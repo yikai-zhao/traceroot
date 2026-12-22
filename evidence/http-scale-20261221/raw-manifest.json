@@ -1,0 +1,90 @@
+{
+  "traceroot-final-scale/analysis01.json": {
+    "bytes": 1883,
+    "sha256": "70228ea6a0e2b5c87a1df3d191c774e434e062d264e14881b7688e6eec1c23c9"
+  },
+  "traceroot-final-scale/analysis23.json": {
+    "bytes": 1881,
+    "sha256": "c91d2969a4001b84e42c7fdbe45987184eccc867d7cd3f173a6f8d33279177f6"
+  },
+  "traceroot-final-scale/shard0/report.json": {
+    "bytes": 627,
+    "sha256": "3ffa09baa3fab21643728487760b5e3ffdb6be6ee3ce82c8f21d24f8da8ff9cd"
+  },
+  "traceroot-final-scale/shard0/latency_ns.txt": {
+    "bytes": 2092885,
+    "sha256": "22d80388688f99946c5f5bc45851f4072e466be91da6af9d66f407ae146df2f1"
+  },
+  "traceroot-final-scale/shard0/spans.jsonl": {
+    "bytes": 564279305,
+    "sha256": "e2119c168f6fc33614b6c1f05d213e62a8c7edf96670b67d807ea669945ee7fd"
+  },
+  "traceroot-final-scale/shard3/report.json": {
+    "bytes": 628,
+    "sha256": "188c4c2cbf4c42bef78274f6646b10159e9da7406d28992873726885b25341fc"
+  },
+  "traceroot-final-scale/shard3/latency_ns.txt": {
+    "bytes": 2084008,
+    "sha256": "9b0c067303945022d4105ebe5b3007f7667daa531eeeba88bb330694e140c8ca"
+  },
+  "traceroot-final-scale/shard3/spans.jsonl": {
+    "bytes": 564279359,
+    "sha256": "b3b081cfee3d7949c905b893f7f8dda752c3fce3d0470360b37c8aa44eaf0dfb"
+  },
+  "traceroot-final-scale/shard2/report.json": {
+    "bytes": 629,
+    "sha256": "88b0a2fc97b9d05b91400e1d8a2875685bac06ad3d0992205c3d9155fbda55a7"
+  },
+  "traceroot-final-scale/shard2/latency_ns.txt": {
+    "bytes": 2084317,
+    "sha256": "bd4533601d3c1a506c0010c0fd20e4ece347c1782a24923563e48d6e60b88861"
+  },
+  "traceroot-final-scale/shard2/spans.jsonl": {
+    "bytes": 564273052,
+    "sha256": "7128ba45403ae5aee65d5b5e44a3c947ddd532812cb56de2aed36c6e628f55e2"
+  },
+  "traceroot-final-scale/shard1/report.json": {
+    "bytes": 627,
+    "sha256": "52f843c8eaee3ec85ac7e7ec023db5eeddf8855cfeddd5613070b18971f3978e"
+  },
+  "traceroot-final-scale/shard1/latency_ns.txt": {
+    "bytes": 2092235,
+    "sha256": "6d6149b78ed6244bb2d4ee7017cb7b17a54af4bb600d90de2e928b4f1d4729ee"
+  },
+  "traceroot-final-scale/shard1/spans.jsonl": {
+    "bytes": 564283137,
+    "sha256": "a56f7ac24132f0b1376139ed76019b7572e092a4a298221300b51fa8b29441db"
+  },
+  "traceroot-fault2/summary.json": {
+    "bytes": 396,
+    "sha256": "7e77379f116cc5a0aa6221c93d2bdd36a2f784556215211bd8d21c54c571a2d5"
+  },
+  "traceroot-fault2/predictions.json": {
+    "bytes": 231874,
+    "sha256": "86202e551d7f7757407a4bbeae17202582bacacc8c6edfafdd65388de24089c1"
+  },
+  "traceroot-fault2/ground_truth.json": {
+    "bytes": 4000,
+    "sha256": "64dfedff4a4758b1e53513804690bbd8ccf46d1bb7963c50f67412f8704965b0"
+  },
+  "traceroot-fault2/assignment.json": {
+    "bytes": 98340,
+    "sha256": "bbff4cf1839af3b055d6ca9d90ffac80bd4b0cdd7772c846a4534f93d36e06c9"
+  },
+  "traceroot-fault2/schedule.json": {
+    "bytes": 27000,
+    "sha256": "fdda1dfdd50f96ab683af610b54ad33b745c19df0cd68411e6176179a53b0abe"
+  },
+  "traceroot-fault2/http/report.json": {
+    "bytes": 616,
+    "sha256": "014be9259c4ef017755b2e3dd0589f2bca7a16ef438e64fb067c79a7dd581665"
+  },
+  "traceroot-fault2/http/latency_ns.txt": {
+    "bytes": 59091,
+    "sha256": "32f5fe48f2e9cd09f16606ce6574b33be4284e64f6e9b730336fe6e5c607419c"
+  },
+  "traceroot-fault2/http/spans.jsonl": {
+    "bytes": 16737114,
+    "sha256": "838c9664b7837c9a703ed37a7e572d6c66983acebb64d5130b6dff31ffecbf00"
+  }
+}

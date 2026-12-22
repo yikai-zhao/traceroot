@@ -1,0 +1,7 @@
+# Eight independent local HTTP service processes (2026-12-21)
+This extends the prior million-request single-process chain, rather than retroactively describing it as multiple processes. Eight separate listening service processes propagate trace IDs over HTTP/TCP and write per-service logs. SQLite externally groups unordered span logs with a unique trace/stage key and rejects partial traces. All share the same host monotonic clock; no cross-host inference.
+Four concurrent client workers, randomized baseline/candidate assignment, 1,250 distinct labeled episodes, three baseline and three candidate requests each. Actual 7,500 root HTTP requests, 60,000 spans, p99 root latency 125.27 ms at 117.87 root requests/s including fault workload. Existing exclusive-wall-time diagnosis: 468/500 sleep faults correctly localized, 396/500 CPU faults, 42/250 control false alarms (16.8%). CPU contention and concurrent episodes can contaminate measured exclusive wall time; this experiment does not establish the cause of every wrong prediction. Earlier controlled single-process scores are not representative of this more challenging workload.
+Ground truth, assignments, predictions, and summary are kept in [evidence](../evidence/multiprocess-20261221/). The complete per-service JSONL logs and root latencies were archived separately.
+```sh
+PYTHONPATH=src python experiments/multiprocess_chain.py --out lab-output/multiprocess --faults-per-kind 500 --controls 250 --workers 4
+```
