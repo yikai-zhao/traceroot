@@ -1,0 +1,28 @@
+{
+  "root_attempts": 7500,
+  "root_successes": 7500,
+  "root_failures": 0,
+  "service_http_calls": [
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500
+  ],
+  "recorded_spans": 60000,
+  "seconds": 20.037133408000045,
+  "root_success_per_second": 374.30503891367727,
+  "p50_ms": 0.90228,
+  "p95_ms": 52.02431,
+  "p99_ms": 53.14274,
+  "p999_ms": 146.254039,
+  "workers": 8,
+  "fault": "scheduled",
+  "delay_ms": 50.0,
+  "peak_rss_kib": 20992,
+  "span_sha256": "838c9664b7837c9a703ed37a7e572d6c66983acebb64d5130b6dff31ffecbf00",
+  "scope": "one process, eight loopback TCP HTTP listeners"
+}

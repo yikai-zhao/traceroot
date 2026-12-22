@@ -13,11 +13,15 @@ def main():
     parser.add_argument('--compare', nargs=2, type=Path,
                         metavar=('BASELINE_JSONL', 'CANDIDATE_JSONL'),
                         help='compare repeated traces of the same operation')
+    parser.add_argument('--stream-compare', nargs=2, type=Path, metavar=('BASELINE_JSONL','CANDIDATE_JSONL'), help='disk-backed contiguous span-group comparison')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
-    if bool(args.events) == bool(args.compare):
+    if sum(bool(x) for x in (args.events,args.compare,args.stream_compare)) != 1:
         parser.error('choose an event file or --compare BASELINE CANDIDATE')
-    if args.compare:
+    if args.stream_compare:
+        from .streaming import compare_streams
+        report = compare_streams(*args.stream_compare)
+    elif args.compare:
         left, left_sha = read_events(args.compare[0])
         right, right_sha = read_events(args.compare[1])
         report = compare_runs(left, right)
