@@ -2,6 +2,7 @@
 
 Evidence-grounded latency regression diagnosis across service boundaries.
 
+**2026-12-21:** [Eight independent HTTP service processes, 7,500 root requests, 60,000 spans, and harder fault evidence](docs/MULTIPROCESS_CHAIN.md). The concurrent CPU/control results expose limits of exclusive-wall-time attribution.
 TraceRoot validates request/span relationships, attributes **exclusive** service time and compares repeated traces. It reports the largest measured latency contributor and cites the underlying event IDs. If requests, services or clocks are incomparable, it abstains instead of guessing.
 
 **What runs now:** deterministic offline analyzer; real localhost Python→C++ HTTP experiment with trace propagation, monotonic timestamps and controlled CPU regressions. **Not** a production profiler, OpenTelemetry collector, AI agent or proven autonomous root-cause detector.
