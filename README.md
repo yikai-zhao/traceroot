@@ -1,11 +1,21 @@
 # TraceRoot
 
-Evidence-grounded latency regression diagnosis across service boundaries.
+Latency regression analysis for HTTP service chains using exclusive span attribution, validated trace topology, and exact disk-backed cohort comparison.
 
-**2026-12-21:** [Eight independent HTTP service processes, 7,500 root requests, 60,000 spans, and harder fault evidence](docs/MULTIPROCESS_CHAIN.md). The concurrent CPU/control results expose limits of exclusive-wall-time attribution.
-TraceRoot validates request/span relationships, attributes **exclusive** service time and compares repeated traces. It reports the largest measured latency contributor and cites the underlying event IDs. If requests, services or clocks are incomparable, it abstains instead of guessing.
+[Local release validation](docs/RELEASE_VALIDATION_20261221.md)
 
-**What runs now:** deterministic offline analyzer; real localhost Python→C++ HTTP experiment with trace propagation, monotonic timestamps and controlled CPU regressions. **Not** a production profiler, OpenTelemetry collector, AI agent or proven autonomous root-cause detector.
+## Measured results
+
+| Experiment | Result |
+|---|---|
+| Real HTTP scale (four local shards) | 1,000,004 root requests; 8,000,032 measured spans |
+| Disk-backed analysis | 59K spans/s; 33 MiB peak analyzer RSS per comparison |
+| Controlled delay localization | 1,000/1,000 correct vs 130/1,000 inclusive-time ranking; 0/250 control alarms |
+| Eight independent local services | 7,500 requests, 60,000 spans; 468/500 sleep and 396/500 CPU faults correctly localized; 42/250 control alarms |
+
+[Scale methodology and reproducibility](docs/REAL_HTTP_SCALE_20261221.md) · [Multi-process experiment](docs/MULTIPROCESS_CHAIN.md) · [Raw evidence and manifests](evidence/)
+
+TraceRoot validates request/span relationships, attributes exclusive service time, and reports measured contributors with evidence IDs. The streaming comparison uses SQLite for trace identity and exact medians. When trace topology or clocks are incomparable, the analyzer abstains.
 
 ## Reproduce
 

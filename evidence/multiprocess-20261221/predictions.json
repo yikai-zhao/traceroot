@@ -1,0 +1,8752 @@
+[
+  {
+    "case": 0,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.799,
+    "wall_after": 40.99
+  },
+  {
+    "case": 1,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 41.213,
+    "wall_after": 83.437
+  },
+  {
+    "case": 2,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.78,
+    "wall_after": 41.334
+  },
+  {
+    "case": 3,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 2.184,
+    "wall_after": 0.983
+  },
+  {
+    "case": 4,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 40.387
+  },
+  {
+    "case": 5,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.539,
+    "wall_after": 0.897
+  },
+  {
+    "case": 6,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.42,
+    "wall_after": 0.94
+  },
+  {
+    "case": 7,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 5.495,
+    "wall_after": 90.204
+  },
+  {
+    "case": 8,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 40.884,
+    "wall_after": 88.699
+  },
+  {
+    "case": 9,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.907,
+    "wall_after": 86.628
+  },
+  {
+    "case": 10,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.983,
+    "wall_after": 1.036
+  },
+  {
+    "case": 11,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.319,
+    "wall_after": 51.921
+  },
+  {
+    "case": 12,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.177,
+    "wall_after": 40.887
+  },
+  {
+    "case": 13,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.268,
+    "wall_after": 89.327
+  },
+  {
+    "case": 14,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.161,
+    "wall_after": 42.887
+  },
+  {
+    "case": 15,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.065,
+    "wall_after": 41.4
+  },
+  {
+    "case": 16,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.16,
+    "wall_after": 53.252
+  },
+  {
+    "case": 17,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.893,
+    "wall_after": 1.107
+  },
+  {
+    "case": 18,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.073,
+    "wall_after": 0.816
+  },
+  {
+    "case": 19,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.939,
+    "wall_after": 0.973
+  },
+  {
+    "case": 20,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.51,
+    "wall_after": 41.792
+  },
+  {
+    "case": 21,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.877,
+    "wall_after": 41.38
+  },
+  {
+    "case": 22,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.818,
+    "wall_after": 81.428
+  },
+  {
+    "case": 23,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.803,
+    "wall_after": 85.257
+  },
+  {
+    "case": 24,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.749,
+    "wall_after": 51.242
+  },
+  {
+    "case": 25,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.368,
+    "wall_after": 81.57
+  },
+  {
+    "case": 26,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 82.833
+  },
+  {
+    "case": 27,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.892,
+    "wall_after": 1.314
+  },
+  {
+    "case": 28,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 5.276,
+    "wall_after": 85.299
+  },
+  {
+    "case": 29,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.007,
+    "wall_after": 82.666
+  },
+  {
+    "case": 30,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.145,
+    "wall_after": 41.862
+  },
+  {
+    "case": 31,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.472,
+    "wall_after": 40.929
+  },
+  {
+    "case": 32,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.033,
+    "wall_after": 40.668
+  },
+  {
+    "case": 33,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.146,
+    "wall_after": 41.433
+  },
+  {
+    "case": 34,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 41.032,
+    "wall_after": 80.902
+  },
+  {
+    "case": 35,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.969,
+    "wall_after": 0.783
+  },
+  {
+    "case": 36,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.922,
+    "wall_after": 52.429
+  },
+  {
+    "case": 37,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.386,
+    "wall_after": 41.256
+  },
+  {
+    "case": 38,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.796,
+    "wall_after": 88.587
+  },
+  {
+    "case": 39,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.037,
+    "wall_after": 41.342
+  },
+  {
+    "case": 40,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.88,
+    "wall_after": 41.832
+  },
+  {
+    "case": 41,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.791,
+    "wall_after": 82.115
+  },
+  {
+    "case": 42,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.063,
+    "wall_after": 52.409
+  },
+  {
+    "case": 43,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.848,
+    "wall_after": 41.581
+  },
+  {
+    "case": 44,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 42.175,
+    "wall_after": 82.399
+  },
+  {
+    "case": 45,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 42.245,
+    "wall_after": 41.974
+  },
+  {
+    "case": 46,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.945,
+    "wall_after": 1.714
+  },
+  {
+    "case": 47,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 38.692,
+    "wall_after": 83.811
+  },
+  {
+    "case": 48,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.868,
+    "wall_after": 90.412
+  },
+  {
+    "case": 49,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 0.969
+  },
+  {
+    "case": 50,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.178,
+    "wall_after": 42.64
+  },
+  {
+    "case": 51,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 2.775,
+    "wall_after": 41.705
+  },
+  {
+    "case": 52,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.092,
+    "wall_after": 51.891
+  },
+  {
+    "case": 53,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.144,
+    "wall_after": 81.583
+  },
+  {
+    "case": 54,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.404,
+    "wall_after": 51.448
+  },
+  {
+    "case": 55,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.179,
+    "wall_after": 0.819
+  },
+  {
+    "case": 56,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.048,
+    "wall_after": 51.958
+  },
+  {
+    "case": 57,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.82,
+    "wall_after": 52.264
+  },
+  {
+    "case": 58,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.596,
+    "wall_after": 41.452
+  },
+  {
+    "case": 59,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.937,
+    "wall_after": 52.061
+  },
+  {
+    "case": 60,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.93,
+    "wall_after": 0.862
+  },
+  {
+    "case": 61,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.981,
+    "wall_after": 51.209
+  },
+  {
+    "case": 62,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 41.14,
+    "wall_after": 82.886
+  },
+  {
+    "case": 63,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.128,
+    "wall_after": 41.249
+  },
+  {
+    "case": 64,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.067,
+    "wall_after": 80.845
+  },
+  {
+    "case": 65,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.82,
+    "wall_after": 41.426
+  },
+  {
+    "case": 66,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.973,
+    "wall_after": 41.865
+  },
+  {
+    "case": 67,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.235,
+    "wall_after": 83.28
+  },
+  {
+    "case": 68,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.421,
+    "wall_after": 0.804
+  },
+  {
+    "case": 69,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.353,
+    "wall_after": 41.552
+  },
+  {
+    "case": 70,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.555,
+    "wall_after": 83.71
+  },
+  {
+    "case": 71,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.072,
+    "wall_after": 42.79
+  },
+  {
+    "case": 72,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.895,
+    "wall_after": 91.061
+  },
+  {
+    "case": 73,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.832,
+    "wall_after": 51.357
+  },
+  {
+    "case": 74,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.038,
+    "wall_after": 41.485
+  },
+  {
+    "case": 75,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.095,
+    "wall_after": 1.003
+  },
+  {
+    "case": 76,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.898,
+    "wall_after": 80.317
+  },
+  {
+    "case": 77,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.884,
+    "wall_after": 41.468
+  },
+  {
+    "case": 78,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 2.814,
+    "wall_after": 81.219
+  },
+  {
+    "case": 79,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.011,
+    "wall_after": 84.417
+  },
+  {
+    "case": 80,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.948,
+    "wall_after": 41.307
+  },
+  {
+    "case": 81,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.051,
+    "wall_after": 82.892
+  },
+  {
+    "case": 82,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.896,
+    "wall_after": 52.068
+  },
+  {
+    "case": 83,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.9,
+    "wall_after": 86.183
+  },
+  {
+    "case": 84,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.179,
+    "wall_after": 41.855
+  },
+  {
+    "case": 85,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.982,
+    "wall_after": 52.503
+  },
+  {
+    "case": 86,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.842,
+    "wall_after": 0.905
+  },
+  {
+    "case": 87,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.904,
+    "wall_after": 56.557
+  },
+  {
+    "case": 88,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.167,
+    "wall_after": 41.297
+  },
+  {
+    "case": 89,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.827,
+    "wall_after": 92.456
+  },
+  {
+    "case": 90,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.668,
+    "wall_after": 42.41
+  },
+  {
+    "case": 91,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.04,
+    "wall_after": 41.494
+  },
+  {
+    "case": 92,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.959,
+    "wall_after": 41.582
+  },
+  {
+    "case": 93,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.898,
+    "wall_after": 41.462
+  },
+  {
+    "case": 94,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.878,
+    "wall_after": 83.387
+  },
+  {
+    "case": 95,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 40.725,
+    "wall_after": 81.907
+  },
+  {
+    "case": 96,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.774,
+    "wall_after": 51.296
+  },
+  {
+    "case": 97,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.067,
+    "wall_after": 43.856
+  },
+  {
+    "case": 98,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.816,
+    "wall_after": 1.922
+  },
+  {
+    "case": 99,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.278,
+    "wall_after": 1.266
+  },
+  {
+    "case": 100,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.987,
+    "wall_after": 52.437
+  },
+  {
+    "case": 101,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.944,
+    "wall_after": 52.2
+  },
+  {
+    "case": 102,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.506,
+    "wall_after": 41.377
+  },
+  {
+    "case": 103,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.377,
+    "wall_after": 0.977
+  },
+  {
+    "case": 104,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 2.134,
+    "wall_after": 51.973
+  },
+  {
+    "case": 105,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 41.28,
+    "wall_after": 90.769
+  },
+  {
+    "case": 106,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.177,
+    "wall_after": 83.432
+  },
+  {
+    "case": 107,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 2.322,
+    "wall_after": 54.976
+  },
+  {
+    "case": 108,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.007,
+    "wall_after": 83.43
+  },
+  {
+    "case": 109,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.7,
+    "wall_after": 85.025
+  },
+  {
+    "case": 110,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.07,
+    "wall_after": 43.03
+  },
+  {
+    "case": 111,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.695,
+    "wall_after": 92.692
+  },
+  {
+    "case": 112,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.937,
+    "wall_after": 0.732
+  },
+  {
+    "case": 113,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.925,
+    "wall_after": 41.537
+  },
+  {
+    "case": 114,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.834,
+    "wall_after": 41.387
+  },
+  {
+    "case": 115,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 2.07,
+    "wall_after": 41.183
+  },
+  {
+    "case": 116,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.35,
+    "wall_after": 80.875
+  },
+  {
+    "case": 117,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.709,
+    "wall_after": 52.048
+  },
+  {
+    "case": 118,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.982,
+    "wall_after": 85.963
+  },
+  {
+    "case": 119,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.812,
+    "wall_after": 41.589
+  },
+  {
+    "case": 120,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.92,
+    "wall_after": 51.998
+  },
+  {
+    "case": 121,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.231,
+    "wall_after": 82.955
+  },
+  {
+    "case": 122,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 4.965,
+    "wall_after": 41.623
+  },
+  {
+    "case": 123,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.797,
+    "wall_after": 41.555
+  },
+  {
+    "case": 124,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.85,
+    "wall_after": 83.86
+  },
+  {
+    "case": 125,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.349,
+    "wall_after": 125.44
+  },
+  {
+    "case": 126,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.786,
+    "wall_after": 41.524
+  },
+  {
+    "case": 127,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.002,
+    "wall_after": 83.142
+  },
+  {
+    "case": 128,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.872,
+    "wall_after": 86.959
+  },
+  {
+    "case": 129,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.988,
+    "wall_after": 41.374
+  },
+  {
+    "case": 130,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.814,
+    "wall_after": 0.87
+  },
+  {
+    "case": 131,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.433,
+    "wall_after": 83.654
+  },
+  {
+    "case": 132,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.009,
+    "wall_after": 51.749
+  },
+  {
+    "case": 133,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.742,
+    "wall_after": 41.428
+  },
+  {
+    "case": 134,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.514,
+    "wall_after": 41.725
+  },
+  {
+    "case": 135,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.003,
+    "wall_after": 41.586
+  },
+  {
+    "case": 136,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.887,
+    "wall_after": 83.006
+  },
+  {
+    "case": 137,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.964,
+    "wall_after": 42.081
+  },
+  {
+    "case": 138,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.838,
+    "wall_after": 41.148
+  },
+  {
+    "case": 139,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 2.767,
+    "wall_after": 91.229
+  },
+  {
+    "case": 140,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.79,
+    "wall_after": 41.687
+  },
+  {
+    "case": 141,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.141,
+    "wall_after": 54.95
+  },
+  {
+    "case": 142,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.002,
+    "wall_after": 1.428
+  },
+  {
+    "case": 143,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.019,
+    "wall_after": 86.48
+  },
+  {
+    "case": 144,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.92,
+    "wall_after": 41.392
+  },
+  {
+    "case": 145,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.395,
+    "wall_after": 41.551
+  },
+  {
+    "case": 146,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.883,
+    "wall_after": 83.645
+  },
+  {
+    "case": 147,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.531,
+    "wall_after": 41.809
+  },
+  {
+    "case": 148,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.055,
+    "wall_after": 39.261
+  },
+  {
+    "case": 149,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.424,
+    "wall_after": 41.174
+  },
+  {
+    "case": 150,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.675,
+    "wall_after": 41.208
+  },
+  {
+    "case": 151,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.718,
+    "wall_after": 41.467
+  },
+  {
+    "case": 152,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.8,
+    "wall_after": 0.788
+  },
+  {
+    "case": 153,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.874,
+    "wall_after": 41.458
+  },
+  {
+    "case": 154,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.322,
+    "wall_after": 52.179
+  },
+  {
+    "case": 155,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.754,
+    "wall_after": 84.732
+  },
+  {
+    "case": 156,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.991,
+    "wall_after": 0.809
+  },
+  {
+    "case": 157,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.127,
+    "wall_after": 1.236
+  },
+  {
+    "case": 158,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.863,
+    "wall_after": 1.034
+  },
+  {
+    "case": 159,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.948,
+    "wall_after": 91.05
+  },
+  {
+    "case": 160,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.326,
+    "wall_after": 41.026
+  },
+  {
+    "case": 161,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.138,
+    "wall_after": 2.174
+  },
+  {
+    "case": 162,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.281,
+    "wall_after": 86.858
+  },
+  {
+    "case": 163,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.857,
+    "wall_after": 88.287
+  },
+  {
+    "case": 164,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.927,
+    "wall_after": 82.051
+  },
+  {
+    "case": 165,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.314,
+    "wall_after": 41.188
+  },
+  {
+    "case": 166,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.764,
+    "wall_after": 41.25
+  },
+  {
+    "case": 167,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.982,
+    "wall_after": 83.803
+  },
+  {
+    "case": 168,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.074,
+    "wall_after": 41.276
+  },
+  {
+    "case": 169,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.973,
+    "wall_after": 41.411
+  },
+  {
+    "case": 170,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.617,
+    "wall_after": 83.069
+  },
+  {
+    "case": 171,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 41.33,
+    "wall_after": 83.767
+  },
+  {
+    "case": 172,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.838,
+    "wall_after": 81.371
+  },
+  {
+    "case": 173,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.195,
+    "wall_after": 41.329
+  },
+  {
+    "case": 174,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.141,
+    "wall_after": 0.886
+  },
+  {
+    "case": 175,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.674,
+    "wall_after": 41.14
+  },
+  {
+    "case": 176,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.87,
+    "wall_after": 41.372
+  },
+  {
+    "case": 177,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.653,
+    "wall_after": 41.113
+  },
+  {
+    "case": 178,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.972,
+    "wall_after": 51.593
+  },
+  {
+    "case": 179,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.97,
+    "wall_after": 52.048
+  },
+  {
+    "case": 180,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.797,
+    "wall_after": 41.148
+  },
+  {
+    "case": 181,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.108,
+    "wall_after": 41.999
+  },
+  {
+    "case": 182,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.741,
+    "wall_after": 40.567
+  },
+  {
+    "case": 183,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.876,
+    "wall_after": 41.585
+  },
+  {
+    "case": 184,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.958,
+    "wall_after": 41.856
+  },
+  {
+    "case": 185,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.796,
+    "wall_after": 87.412
+  },
+  {
+    "case": 186,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.383,
+    "wall_after": 41.393
+  },
+  {
+    "case": 187,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.101,
+    "wall_after": 0.965
+  },
+  {
+    "case": 188,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.176,
+    "wall_after": 0.811
+  },
+  {
+    "case": 189,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.78,
+    "wall_after": 84.437
+  },
+  {
+    "case": 190,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.912,
+    "wall_after": 41.332
+  },
+  {
+    "case": 191,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 3.648,
+    "wall_after": 41.938
+  },
+  {
+    "case": 192,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 41.164,
+    "wall_after": 91.903
+  },
+  {
+    "case": 193,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.988,
+    "wall_after": 42.424
+  },
+  {
+    "case": 194,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.876,
+    "wall_after": 43.079
+  },
+  {
+    "case": 195,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.414,
+    "wall_after": 1.046
+  },
+  {
+    "case": 196,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.825,
+    "wall_after": 41.379
+  },
+  {
+    "case": 197,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.866,
+    "wall_after": 41.436
+  },
+  {
+    "case": 198,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.997,
+    "wall_after": 42.025
+  },
+  {
+    "case": 199,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 46.883,
+    "wall_after": 84.387
+  },
+  {
+    "case": 200,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.75,
+    "wall_after": 82.476
+  },
+  {
+    "case": 201,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.944,
+    "wall_after": 46.025
+  },
+  {
+    "case": 202,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.305,
+    "wall_after": 0.964
+  },
+  {
+    "case": 203,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.581,
+    "wall_after": 53.268
+  },
+  {
+    "case": 204,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.029,
+    "wall_after": 42.691
+  },
+  {
+    "case": 205,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.084,
+    "wall_after": 91.733
+  },
+  {
+    "case": 206,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.966,
+    "wall_after": 83.478
+  },
+  {
+    "case": 207,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.985,
+    "wall_after": 41.115
+  },
+  {
+    "case": 208,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.446,
+    "wall_after": 0.806
+  },
+  {
+    "case": 209,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 51.605
+  },
+  {
+    "case": 210,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.86,
+    "wall_after": 41.325
+  },
+  {
+    "case": 211,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.878,
+    "wall_after": 41.548
+  },
+  {
+    "case": 212,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.95,
+    "wall_after": 51.708
+  },
+  {
+    "case": 213,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.962,
+    "wall_after": 41.568
+  },
+  {
+    "case": 214,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.865,
+    "wall_after": 122.52
+  },
+  {
+    "case": 215,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.943,
+    "wall_after": 0.894
+  },
+  {
+    "case": 216,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.827,
+    "wall_after": 86.507
+  },
+  {
+    "case": 217,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.125,
+    "wall_after": 41.381
+  },
+  {
+    "case": 218,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.999,
+    "wall_after": 41.986
+  },
+  {
+    "case": 219,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.876,
+    "wall_after": 41.457
+  },
+  {
+    "case": 220,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 40.998,
+    "wall_after": 85.766
+  },
+  {
+    "case": 221,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 40.572,
+    "wall_after": 85.162
+  },
+  {
+    "case": 222,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 0.98
+  },
+  {
+    "case": 223,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 41.468,
+    "wall_after": 83.254
+  },
+  {
+    "case": 224,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.977,
+    "wall_after": 42.303
+  },
+  {
+    "case": 225,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.885,
+    "wall_after": 0.891
+  },
+  {
+    "case": 226,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.86,
+    "wall_after": 41.536
+  },
+  {
+    "case": 227,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.367,
+    "wall_after": 52.206
+  },
+  {
+    "case": 228,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.853,
+    "wall_after": 41.331
+  },
+  {
+    "case": 229,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.977,
+    "wall_after": 82.789
+  },
+  {
+    "case": 230,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.017,
+    "wall_after": 51.782
+  },
+  {
+    "case": 231,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.295,
+    "wall_after": 84.288
+  },
+  {
+    "case": 232,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.833,
+    "wall_after": 41.345
+  },
+  {
+    "case": 233,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.832,
+    "wall_after": 41.536
+  },
+  {
+    "case": 234,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 41.492
+  },
+  {
+    "case": 235,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 38.578,
+    "wall_after": 41.201
+  },
+  {
+    "case": 236,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.311,
+    "wall_after": 1.033
+  },
+  {
+    "case": 237,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.892,
+    "wall_after": 41.339
+  },
+  {
+    "case": 238,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.328,
+    "wall_after": 41.571
+  },
+  {
+    "case": 239,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.583,
+    "wall_after": 41.178
+  },
+  {
+    "case": 240,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.963,
+    "wall_after": 41.261
+  },
+  {
+    "case": 241,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 1.348
+  },
+  {
+    "case": 242,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.574,
+    "wall_after": 0.887
+  },
+  {
+    "case": 243,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.264,
+    "wall_after": 52.037
+  },
+  {
+    "case": 244,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 2.022,
+    "wall_after": 82.831
+  },
+  {
+    "case": 245,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.309,
+    "wall_after": 41.331
+  },
+  {
+    "case": 246,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.059,
+    "wall_after": 41.46
+  },
+  {
+    "case": 247,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.802,
+    "wall_after": 41.872
+  },
+  {
+    "case": 248,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.796,
+    "wall_after": 85.731
+  },
+  {
+    "case": 249,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.338,
+    "wall_after": 51.182
+  },
+  {
+    "case": 250,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.238,
+    "wall_after": 41.493
+  },
+  {
+    "case": 251,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.737,
+    "wall_after": 1.212
+  },
+  {
+    "case": 252,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 3.668,
+    "wall_after": 41.471
+  },
+  {
+    "case": 253,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.066,
+    "wall_after": 42.209
+  },
+  {
+    "case": 254,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.13,
+    "wall_after": 41.497
+  },
+  {
+    "case": 255,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.155,
+    "wall_after": 52.143
+  },
+  {
+    "case": 256,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.928,
+    "wall_after": 41.415
+  },
+  {
+    "case": 257,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.983,
+    "wall_after": 41.338
+  },
+  {
+    "case": 258,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.154,
+    "wall_after": 51.267
+  },
+  {
+    "case": 259,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.003,
+    "wall_after": 41.645
+  },
+  {
+    "case": 260,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.267,
+    "wall_after": 0.845
+  },
+  {
+    "case": 261,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.82,
+    "wall_after": 40.974
+  },
+  {
+    "case": 262,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.041,
+    "wall_after": 0.72
+  },
+  {
+    "case": 263,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.857,
+    "wall_after": 41.224
+  },
+  {
+    "case": 264,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.963,
+    "wall_after": 53.164
+  },
+  {
+    "case": 265,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.071,
+    "wall_after": 83.239
+  },
+  {
+    "case": 266,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.162,
+    "wall_after": 88.063
+  },
+  {
+    "case": 267,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.344,
+    "wall_after": 52.644
+  },
+  {
+    "case": 268,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.889,
+    "wall_after": 1.09
+  },
+  {
+    "case": 269,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.934,
+    "wall_after": 92.375
+  },
+  {
+    "case": 270,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.795,
+    "wall_after": 41.869
+  },
+  {
+    "case": 271,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.788,
+    "wall_after": 0.898
+  },
+  {
+    "case": 272,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.171,
+    "wall_after": 81.938
+  },
+  {
+    "case": 273,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 41.348
+  },
+  {
+    "case": 274,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.757,
+    "wall_after": 0.9
+  },
+  {
+    "case": 275,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.027,
+    "wall_after": 41.781
+  },
+  {
+    "case": 276,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.044,
+    "wall_after": 52.371
+  },
+  {
+    "case": 277,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.166,
+    "wall_after": 83.082
+  },
+  {
+    "case": 278,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.07,
+    "wall_after": 0.952
+  },
+  {
+    "case": 279,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.006,
+    "wall_after": 82.851
+  },
+  {
+    "case": 280,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.924,
+    "wall_after": 41.434
+  },
+  {
+    "case": 281,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.785,
+    "wall_after": 44.65
+  },
+  {
+    "case": 282,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.905,
+    "wall_after": 41.561
+  },
+  {
+    "case": 283,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.919,
+    "wall_after": 41.148
+  },
+  {
+    "case": 284,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.122,
+    "wall_after": 54.166
+  },
+  {
+    "case": 285,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.079,
+    "wall_after": 41.445
+  },
+  {
+    "case": 286,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.038,
+    "wall_after": 85.221
+  },
+  {
+    "case": 287,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 38.39,
+    "wall_after": 41.02
+  },
+  {
+    "case": 288,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 40.301,
+    "wall_after": 82.525
+  },
+  {
+    "case": 289,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.965,
+    "wall_after": 84.552
+  },
+  {
+    "case": 290,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.337,
+    "wall_after": 83.971
+  },
+  {
+    "case": 291,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.991,
+    "wall_after": 41.518
+  },
+  {
+    "case": 292,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.618,
+    "wall_after": 41.46
+  },
+  {
+    "case": 293,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.509,
+    "wall_after": 41.437
+  },
+  {
+    "case": 294,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.198,
+    "wall_after": 42.014
+  },
+  {
+    "case": 295,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.901,
+    "wall_after": 84.647
+  },
+  {
+    "case": 296,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.974,
+    "wall_after": 42.406
+  },
+  {
+    "case": 297,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.959,
+    "wall_after": 51.973
+  },
+  {
+    "case": 298,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.907,
+    "wall_after": 42.587
+  },
+  {
+    "case": 299,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 45.526,
+    "wall_after": 41.885
+  },
+  {
+    "case": 300,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.07,
+    "wall_after": 52.999
+  },
+  {
+    "case": 301,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 39.26,
+    "wall_after": 41.379
+  },
+  {
+    "case": 302,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.793,
+    "wall_after": 86.83
+  },
+  {
+    "case": 303,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.941,
+    "wall_after": 51.029
+  },
+  {
+    "case": 304,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.197,
+    "wall_after": 41.603
+  },
+  {
+    "case": 305,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.026,
+    "wall_after": 85.376
+  },
+  {
+    "case": 306,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.02,
+    "wall_after": 42.544
+  },
+  {
+    "case": 307,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.071,
+    "wall_after": 41.466
+  },
+  {
+    "case": 308,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 41.394
+  },
+  {
+    "case": 309,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.912,
+    "wall_after": 84.697
+  },
+  {
+    "case": 310,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.759,
+    "wall_after": 41.336
+  },
+  {
+    "case": 311,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.993,
+    "wall_after": 51.552
+  },
+  {
+    "case": 312,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.094,
+    "wall_after": 1.154
+  },
+  {
+    "case": 313,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.129,
+    "wall_after": 1.082
+  },
+  {
+    "case": 314,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.882,
+    "wall_after": 41.376
+  },
+  {
+    "case": 315,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.779,
+    "wall_after": 0.968
+  },
+  {
+    "case": 316,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 40.465,
+    "wall_after": 86.973
+  },
+  {
+    "case": 317,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.952,
+    "wall_after": 84.849
+  },
+  {
+    "case": 318,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.816,
+    "wall_after": 0.822
+  },
+  {
+    "case": 319,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.542,
+    "wall_after": 41.211
+  },
+  {
+    "case": 320,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.925,
+    "wall_after": 83.584
+  },
+  {
+    "case": 321,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.357,
+    "wall_after": 84.123
+  },
+  {
+    "case": 322,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.854,
+    "wall_after": 41.416
+  },
+  {
+    "case": 323,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 83.697
+  },
+  {
+    "case": 324,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.057,
+    "wall_after": 0.935
+  },
+  {
+    "case": 325,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.764,
+    "wall_after": 40.614
+  },
+  {
+    "case": 326,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.89,
+    "wall_after": 0.813
+  },
+  {
+    "case": 327,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.011,
+    "wall_after": 0.907
+  },
+  {
+    "case": 328,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.907,
+    "wall_after": 52.176
+  },
+  {
+    "case": 329,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.892,
+    "wall_after": 41.292
+  },
+  {
+    "case": 330,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.28,
+    "wall_after": 0.805
+  },
+  {
+    "case": 331,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.814,
+    "wall_after": 42.029
+  },
+  {
+    "case": 332,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 4.264,
+    "wall_after": 1.429
+  },
+  {
+    "case": 333,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.01,
+    "wall_after": 1.043
+  },
+  {
+    "case": 334,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.033,
+    "wall_after": 41.248
+  },
+  {
+    "case": 335,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.905,
+    "wall_after": 88.481
+  },
+  {
+    "case": 336,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.327,
+    "wall_after": 41.349
+  },
+  {
+    "case": 337,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.8,
+    "wall_after": 51.353
+  },
+  {
+    "case": 338,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.008,
+    "wall_after": 42.059
+  },
+  {
+    "case": 339,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.192,
+    "wall_after": 47.759
+  },
+  {
+    "case": 340,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.916,
+    "wall_after": 41.271
+  },
+  {
+    "case": 341,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.926,
+    "wall_after": 83.965
+  },
+  {
+    "case": 342,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.983,
+    "wall_after": 88.373
+  },
+  {
+    "case": 343,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 7.314,
+    "wall_after": 87.67
+  },
+  {
+    "case": 344,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.59,
+    "wall_after": 67.88
+  },
+  {
+    "case": 345,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.887,
+    "wall_after": 83.685
+  },
+  {
+    "case": 346,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.169,
+    "wall_after": 51.783
+  },
+  {
+    "case": 347,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.803,
+    "wall_after": 41.242
+  },
+  {
+    "case": 348,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.13,
+    "wall_after": 51.837
+  },
+  {
+    "case": 349,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.311,
+    "wall_after": 84.36
+  },
+  {
+    "case": 350,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.182,
+    "wall_after": 0.935
+  },
+  {
+    "case": 351,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.973,
+    "wall_after": 81.299
+  },
+  {
+    "case": 352,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.924,
+    "wall_after": 41.437
+  },
+  {
+    "case": 353,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.447,
+    "wall_after": 41.892
+  },
+  {
+    "case": 354,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 41.312
+  },
+  {
+    "case": 355,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.93,
+    "wall_after": 0.894
+  },
+  {
+    "case": 356,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.816,
+    "wall_after": 51.522
+  },
+  {
+    "case": 357,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.777,
+    "wall_after": 42.553
+  },
+  {
+    "case": 358,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.955,
+    "wall_after": 41.422
+  },
+  {
+    "case": 359,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 41.43
+  },
+  {
+    "case": 360,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.914,
+    "wall_after": 41.182
+  },
+  {
+    "case": 361,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 38.348,
+    "wall_after": 53.111
+  },
+  {
+    "case": 362,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.376,
+    "wall_after": 43.528
+  },
+  {
+    "case": 363,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.667,
+    "wall_after": 52.424
+  },
+  {
+    "case": 364,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.041,
+    "wall_after": 52.263
+  },
+  {
+    "case": 365,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.959,
+    "wall_after": 0.819
+  },
+  {
+    "case": 366,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.123,
+    "wall_after": 88.899
+  },
+  {
+    "case": 367,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.859,
+    "wall_after": 41.704
+  },
+  {
+    "case": 368,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 11.518,
+    "wall_after": 81.216
+  },
+  {
+    "case": 369,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.033,
+    "wall_after": 41.216
+  },
+  {
+    "case": 370,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.456,
+    "wall_after": 86.927
+  },
+  {
+    "case": 371,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.917,
+    "wall_after": 87.089
+  },
+  {
+    "case": 372,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.168,
+    "wall_after": 41.155
+  },
+  {
+    "case": 373,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 41.079,
+    "wall_after": 83.575
+  },
+  {
+    "case": 374,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.923,
+    "wall_after": 87.061
+  },
+  {
+    "case": 375,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.52,
+    "wall_after": 41.463
+  },
+  {
+    "case": 376,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.934,
+    "wall_after": 41.617
+  },
+  {
+    "case": 377,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.848,
+    "wall_after": 0.967
+  },
+  {
+    "case": 378,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.8,
+    "wall_after": 45.528
+  },
+  {
+    "case": 379,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.31,
+    "wall_after": 41.711
+  },
+  {
+    "case": 380,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.745,
+    "wall_after": 82.581
+  },
+  {
+    "case": 381,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.227,
+    "wall_after": 41.356
+  },
+  {
+    "case": 382,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.305,
+    "wall_after": 84.97
+  },
+  {
+    "case": 383,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.294,
+    "wall_after": 42.456
+  },
+  {
+    "case": 384,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.155,
+    "wall_after": 1.575
+  },
+  {
+    "case": 385,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.957,
+    "wall_after": 42.143
+  },
+  {
+    "case": 386,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.928,
+    "wall_after": 51.684
+  },
+  {
+    "case": 387,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.816,
+    "wall_after": 41.596
+  },
+  {
+    "case": 388,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.828,
+    "wall_after": 41.774
+  },
+  {
+    "case": 389,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.916,
+    "wall_after": 0.869
+  },
+  {
+    "case": 390,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 41.192,
+    "wall_after": 87.763
+  },
+  {
+    "case": 391,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.828,
+    "wall_after": 53.048
+  },
+  {
+    "case": 392,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.065,
+    "wall_after": 41.296
+  },
+  {
+    "case": 393,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.009,
+    "wall_after": 2.739
+  },
+  {
+    "case": 394,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.431,
+    "wall_after": 41.141
+  },
+  {
+    "case": 395,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.16,
+    "wall_after": 1.012
+  },
+  {
+    "case": 396,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 4.136,
+    "wall_after": 81.57
+  },
+  {
+    "case": 397,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 41.895,
+    "wall_after": 88.849
+  },
+  {
+    "case": 398,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.037,
+    "wall_after": 84.607
+  },
+  {
+    "case": 399,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.153,
+    "wall_after": 85.561
+  },
+  {
+    "case": 400,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.031,
+    "wall_after": 41.327
+  },
+  {
+    "case": 401,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.854,
+    "wall_after": 81.321
+  },
+  {
+    "case": 402,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.288,
+    "wall_after": 41.515
+  },
+  {
+    "case": 403,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.981,
+    "wall_after": 48.115
+  },
+  {
+    "case": 404,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 42.028,
+    "wall_after": 41.768
+  },
+  {
+    "case": 405,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.892,
+    "wall_after": 82.776
+  },
+  {
+    "case": 406,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.189,
+    "wall_after": 41.384
+  },
+  {
+    "case": 407,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.78,
+    "wall_after": 88.905
+  },
+  {
+    "case": 408,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.922,
+    "wall_after": 41.379
+  },
+  {
+    "case": 409,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.85,
+    "wall_after": 41.476
+  },
+  {
+    "case": 410,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.839,
+    "wall_after": 0.791
+  },
+  {
+    "case": 411,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.228,
+    "wall_after": 41.356
+  },
+  {
+    "case": 412,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.945,
+    "wall_after": 41.64
+  },
+  {
+    "case": 413,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.862,
+    "wall_after": 89.448
+  },
+  {
+    "case": 414,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.155,
+    "wall_after": 84.747
+  },
+  {
+    "case": 415,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.899,
+    "wall_after": 41.338
+  },
+  {
+    "case": 416,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.0,
+    "wall_after": 0.78
+  },
+  {
+    "case": 417,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.819,
+    "wall_after": 51.616
+  },
+  {
+    "case": 418,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.765,
+    "wall_after": 41.863
+  },
+  {
+    "case": 419,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.427,
+    "wall_after": 51.978
+  },
+  {
+    "case": 420,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.952,
+    "wall_after": 46.134
+  },
+  {
+    "case": 421,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.626,
+    "wall_after": 84.683
+  },
+  {
+    "case": 422,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.75,
+    "wall_after": 0.872
+  },
+  {
+    "case": 423,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.696,
+    "wall_after": 41.571
+  },
+  {
+    "case": 424,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.905,
+    "wall_after": 42.145
+  },
+  {
+    "case": 425,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.999,
+    "wall_after": 41.357
+  },
+  {
+    "case": 426,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.692,
+    "wall_after": 52.604
+  },
+  {
+    "case": 427,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.294,
+    "wall_after": 41.314
+  },
+  {
+    "case": 428,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 41.127,
+    "wall_after": 81.457
+  },
+  {
+    "case": 429,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.877,
+    "wall_after": 52.115
+  },
+  {
+    "case": 430,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 83.126
+  },
+  {
+    "case": 431,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.773,
+    "wall_after": 1.175
+  },
+  {
+    "case": 432,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.745,
+    "wall_after": 82.715
+  },
+  {
+    "case": 433,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.049,
+    "wall_after": 1.151
+  },
+  {
+    "case": 434,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.291,
+    "wall_after": 40.986
+  },
+  {
+    "case": 435,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.42,
+    "wall_after": 124.1
+  },
+  {
+    "case": 436,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.943,
+    "wall_after": 41.446
+  },
+  {
+    "case": 437,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.858,
+    "wall_after": 41.443
+  },
+  {
+    "case": 438,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.03,
+    "wall_after": 41.699
+  },
+  {
+    "case": 439,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.35,
+    "wall_after": 43.99
+  },
+  {
+    "case": 440,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.055,
+    "wall_after": 81.279
+  },
+  {
+    "case": 441,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.928,
+    "wall_after": 85.712
+  },
+  {
+    "case": 442,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.389,
+    "wall_after": 0.98
+  },
+  {
+    "case": 443,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.094,
+    "wall_after": 87.253
+  },
+  {
+    "case": 444,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.095,
+    "wall_after": 85.21
+  },
+  {
+    "case": 445,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.129,
+    "wall_after": 85.545
+  },
+  {
+    "case": 446,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.052,
+    "wall_after": 86.11
+  },
+  {
+    "case": 447,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.747,
+    "wall_after": 41.329
+  },
+  {
+    "case": 448,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.441,
+    "wall_after": 42.002
+  },
+  {
+    "case": 449,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.747,
+    "wall_after": 41.472
+  },
+  {
+    "case": 450,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 81.581
+  },
+  {
+    "case": 451,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.361,
+    "wall_after": 41.628
+  },
+  {
+    "case": 452,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.781,
+    "wall_after": 41.162
+  },
+  {
+    "case": 453,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.064,
+    "wall_after": 41.244
+  },
+  {
+    "case": 454,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 41.278,
+    "wall_after": 88.386
+  },
+  {
+    "case": 455,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.321,
+    "wall_after": 0.977
+  },
+  {
+    "case": 456,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.822,
+    "wall_after": 41.361
+  },
+  {
+    "case": 457,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.142,
+    "wall_after": 40.963
+  },
+  {
+    "case": 458,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.879,
+    "wall_after": 41.322
+  },
+  {
+    "case": 459,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.685,
+    "wall_after": 40.538
+  },
+  {
+    "case": 460,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.306,
+    "wall_after": 41.481
+  },
+  {
+    "case": 461,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.058,
+    "wall_after": 42.944
+  },
+  {
+    "case": 462,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.884,
+    "wall_after": 0.895
+  },
+  {
+    "case": 463,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.906,
+    "wall_after": 0.847
+  },
+  {
+    "case": 464,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.992,
+    "wall_after": 51.84
+  },
+  {
+    "case": 465,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.609,
+    "wall_after": 41.518
+  },
+  {
+    "case": 466,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.006,
+    "wall_after": 124.571
+  },
+  {
+    "case": 467,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.395,
+    "wall_after": 41.462
+  },
+  {
+    "case": 468,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.282,
+    "wall_after": 1.677
+  },
+  {
+    "case": 469,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.995,
+    "wall_after": 41.579
+  },
+  {
+    "case": 470,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.467,
+    "wall_after": 40.604
+  },
+  {
+    "case": 471,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.571,
+    "wall_after": 52.191
+  },
+  {
+    "case": 472,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.136,
+    "wall_after": 85.563
+  },
+  {
+    "case": 473,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 40.491,
+    "wall_after": 83.423
+  },
+  {
+    "case": 474,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.228,
+    "wall_after": 52.333
+  },
+  {
+    "case": 475,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.717,
+    "wall_after": 1.056
+  },
+  {
+    "case": 476,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.916,
+    "wall_after": 41.426
+  },
+  {
+    "case": 477,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.847,
+    "wall_after": 5.249
+  },
+  {
+    "case": 478,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.957,
+    "wall_after": 41.451
+  },
+  {
+    "case": 479,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.191,
+    "wall_after": 83.751
+  },
+  {
+    "case": 480,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.894,
+    "wall_after": 88.262
+  },
+  {
+    "case": 481,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.402,
+    "wall_after": 51.661
+  },
+  {
+    "case": 482,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.79,
+    "wall_after": 90.867
+  },
+  {
+    "case": 483,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.063,
+    "wall_after": 85.86
+  },
+  {
+    "case": 484,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.112,
+    "wall_after": 87.296
+  },
+  {
+    "case": 485,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.815,
+    "wall_after": 86.307
+  },
+  {
+    "case": 486,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.939,
+    "wall_after": 10.376
+  },
+  {
+    "case": 487,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 40.764,
+    "wall_after": 83.467
+  },
+  {
+    "case": 488,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.209,
+    "wall_after": 1.636
+  },
+  {
+    "case": 489,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.979,
+    "wall_after": 84.328
+  },
+  {
+    "case": 490,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.043,
+    "wall_after": 0.916
+  },
+  {
+    "case": 491,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.744,
+    "wall_after": 41.195
+  },
+  {
+    "case": 492,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.479,
+    "wall_after": 41.471
+  },
+  {
+    "case": 493,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.83,
+    "wall_after": 41.476
+  },
+  {
+    "case": 494,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.899,
+    "wall_after": 41.374
+  },
+  {
+    "case": 495,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 84.825
+  },
+  {
+    "case": 496,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.798,
+    "wall_after": 42.246
+  },
+  {
+    "case": 497,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.448,
+    "wall_after": 41.11
+  },
+  {
+    "case": 498,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.217,
+    "wall_after": 0.812
+  },
+  {
+    "case": 499,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.928,
+    "wall_after": 0.745
+  },
+  {
+    "case": 500,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.103,
+    "wall_after": 80.489
+  },
+  {
+    "case": 501,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.299,
+    "wall_after": 89.448
+  },
+  {
+    "case": 502,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.863,
+    "wall_after": 67.14
+  },
+  {
+    "case": 503,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.883,
+    "wall_after": 44.44
+  },
+  {
+    "case": 504,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.927,
+    "wall_after": 81.553
+  },
+  {
+    "case": 505,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.847,
+    "wall_after": 54.334
+  },
+  {
+    "case": 506,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.599,
+    "wall_after": 0.812
+  },
+  {
+    "case": 507,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.012,
+    "wall_after": 82.908
+  },
+  {
+    "case": 508,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 41.058,
+    "wall_after": 83.869
+  },
+  {
+    "case": 509,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 3.849,
+    "wall_after": 41.598
+  },
+  {
+    "case": 510,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.583,
+    "wall_after": 41.396
+  },
+  {
+    "case": 511,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.857,
+    "wall_after": 0.813
+  },
+  {
+    "case": 512,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 7.643,
+    "wall_after": 1.413
+  },
+  {
+    "case": 513,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.903,
+    "wall_after": 0.736
+  },
+  {
+    "case": 514,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.933,
+    "wall_after": 52.229
+  },
+  {
+    "case": 515,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.023,
+    "wall_after": 52.948
+  },
+  {
+    "case": 516,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.961,
+    "wall_after": 41.574
+  },
+  {
+    "case": 517,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.817,
+    "wall_after": 87.242
+  },
+  {
+    "case": 518,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.938,
+    "wall_after": 88.317
+  },
+  {
+    "case": 519,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.271,
+    "wall_after": 52.459
+  },
+  {
+    "case": 520,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.579,
+    "wall_after": 51.352
+  },
+  {
+    "case": 521,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.987,
+    "wall_after": 1.02
+  },
+  {
+    "case": 522,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.538,
+    "wall_after": 41.437
+  },
+  {
+    "case": 523,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.906,
+    "wall_after": 0.902
+  },
+  {
+    "case": 524,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.838,
+    "wall_after": 41.241
+  },
+  {
+    "case": 525,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.925,
+    "wall_after": 42.012
+  },
+  {
+    "case": 526,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.087,
+    "wall_after": 41.214
+  },
+  {
+    "case": 527,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.584,
+    "wall_after": 51.462
+  },
+  {
+    "case": 528,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 85.094
+  },
+  {
+    "case": 529,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.148,
+    "wall_after": 51.531
+  },
+  {
+    "case": 530,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.804,
+    "wall_after": 81.541
+  },
+  {
+    "case": 531,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 42.938,
+    "wall_after": 51.388
+  },
+  {
+    "case": 532,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.913,
+    "wall_after": 52.194
+  },
+  {
+    "case": 533,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.356,
+    "wall_after": 51.812
+  },
+  {
+    "case": 534,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.891,
+    "wall_after": 43.036
+  },
+  {
+    "case": 535,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.682,
+    "wall_after": 41.445
+  },
+  {
+    "case": 536,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.033,
+    "wall_after": 91.016
+  },
+  {
+    "case": 537,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.055,
+    "wall_after": 41.64
+  },
+  {
+    "case": 538,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.863,
+    "wall_after": 0.895
+  },
+  {
+    "case": 539,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.981,
+    "wall_after": 0.886
+  },
+  {
+    "case": 540,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.941,
+    "wall_after": 41.275
+  },
+  {
+    "case": 541,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.013,
+    "wall_after": 41.491
+  },
+  {
+    "case": 542,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.764,
+    "wall_after": 86.132
+  },
+  {
+    "case": 543,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.083,
+    "wall_after": 41.18
+  },
+  {
+    "case": 544,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.114,
+    "wall_after": 91.365
+  },
+  {
+    "case": 545,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.798,
+    "wall_after": 83.997
+  },
+  {
+    "case": 546,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.183,
+    "wall_after": 41.618
+  },
+  {
+    "case": 547,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 41.197,
+    "wall_after": 91.926
+  },
+  {
+    "case": 548,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.87,
+    "wall_after": 52.023
+  },
+  {
+    "case": 549,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.878,
+    "wall_after": 51.664
+  },
+  {
+    "case": 550,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 3.821,
+    "wall_after": 82.82
+  },
+  {
+    "case": 551,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.079,
+    "wall_after": 89.896
+  },
+  {
+    "case": 552,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.82,
+    "wall_after": 41.786
+  },
+  {
+    "case": 553,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.833,
+    "wall_after": 41.57
+  },
+  {
+    "case": 554,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.94,
+    "wall_after": 52.25
+  },
+  {
+    "case": 555,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.957,
+    "wall_after": 83.132
+  },
+  {
+    "case": 556,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.893,
+    "wall_after": 83.237
+  },
+  {
+    "case": 557,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.92,
+    "wall_after": 81.151
+  },
+  {
+    "case": 558,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.251,
+    "wall_after": 85.546
+  },
+  {
+    "case": 559,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 46.788
+  },
+  {
+    "case": 560,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.49,
+    "wall_after": 41.408
+  },
+  {
+    "case": 561,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.074,
+    "wall_after": 82.71
+  },
+  {
+    "case": 562,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 41.261
+  },
+  {
+    "case": 563,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.219,
+    "wall_after": 52.192
+  },
+  {
+    "case": 564,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.834,
+    "wall_after": 87.922
+  },
+  {
+    "case": 565,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.921,
+    "wall_after": 41.704
+  },
+  {
+    "case": 566,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.876,
+    "wall_after": 81.381
+  },
+  {
+    "case": 567,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.926,
+    "wall_after": 83.528
+  },
+  {
+    "case": 568,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.002,
+    "wall_after": 41.365
+  },
+  {
+    "case": 569,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.771,
+    "wall_after": 40.2
+  },
+  {
+    "case": 570,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.819,
+    "wall_after": 41.45
+  },
+  {
+    "case": 571,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.156,
+    "wall_after": 1.55
+  },
+  {
+    "case": 572,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.187,
+    "wall_after": 77.733
+  },
+  {
+    "case": 573,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.905,
+    "wall_after": 81.246
+  },
+  {
+    "case": 574,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.209,
+    "wall_after": 0.734
+  },
+  {
+    "case": 575,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.11,
+    "wall_after": 41.516
+  },
+  {
+    "case": 576,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.323,
+    "wall_after": 41.631
+  },
+  {
+    "case": 577,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.109,
+    "wall_after": 41.292
+  },
+  {
+    "case": 578,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.868,
+    "wall_after": 81.223
+  },
+  {
+    "case": 579,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.935,
+    "wall_after": 0.987
+  },
+  {
+    "case": 580,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 40.75,
+    "wall_after": 83.374
+  },
+  {
+    "case": 581,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.116,
+    "wall_after": 1.193
+  },
+  {
+    "case": 582,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.526,
+    "wall_after": 41.295
+  },
+  {
+    "case": 583,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.605,
+    "wall_after": 0.901
+  },
+  {
+    "case": 584,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.87,
+    "wall_after": 52.291
+  },
+  {
+    "case": 585,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.934,
+    "wall_after": 1.191
+  },
+  {
+    "case": 586,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.594,
+    "wall_after": 41.613
+  },
+  {
+    "case": 587,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.979,
+    "wall_after": 1.076
+  },
+  {
+    "case": 588,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.97,
+    "wall_after": 0.949
+  },
+  {
+    "case": 589,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.215,
+    "wall_after": 0.961
+  },
+  {
+    "case": 590,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.594,
+    "wall_after": 41.734
+  },
+  {
+    "case": 591,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.26,
+    "wall_after": 92.033
+  },
+  {
+    "case": 592,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.973,
+    "wall_after": 87.236
+  },
+  {
+    "case": 593,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 41.368,
+    "wall_after": 90.115
+  },
+  {
+    "case": 594,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.656,
+    "wall_after": 52.542
+  },
+  {
+    "case": 595,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.011,
+    "wall_after": 90.865
+  },
+  {
+    "case": 596,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.936,
+    "wall_after": 89.09
+  },
+  {
+    "case": 597,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.436,
+    "wall_after": 53.031
+  },
+  {
+    "case": 598,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 41.559
+  },
+  {
+    "case": 599,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.045,
+    "wall_after": 42.014
+  },
+  {
+    "case": 600,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 80.883
+  },
+  {
+    "case": 601,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.085,
+    "wall_after": 85.287
+  },
+  {
+    "case": 602,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.759,
+    "wall_after": 85.037
+  },
+  {
+    "case": 603,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.851,
+    "wall_after": 41.174
+  },
+  {
+    "case": 604,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.745,
+    "wall_after": 82.044
+  },
+  {
+    "case": 605,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.977,
+    "wall_after": 41.149
+  },
+  {
+    "case": 606,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 3.812,
+    "wall_after": 0.825
+  },
+  {
+    "case": 607,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.723,
+    "wall_after": 81.383
+  },
+  {
+    "case": 608,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.327,
+    "wall_after": 41.451
+  },
+  {
+    "case": 609,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.733,
+    "wall_after": 43.888
+  },
+  {
+    "case": 610,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.399,
+    "wall_after": 41.487
+  },
+  {
+    "case": 611,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.873,
+    "wall_after": 81.459
+  },
+  {
+    "case": 612,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.02,
+    "wall_after": 41.351
+  },
+  {
+    "case": 613,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.814,
+    "wall_after": 52.206
+  },
+  {
+    "case": 614,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 40.668,
+    "wall_after": 83.204
+  },
+  {
+    "case": 615,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.99,
+    "wall_after": 41.002
+  },
+  {
+    "case": 616,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.855,
+    "wall_after": 0.796
+  },
+  {
+    "case": 617,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.264,
+    "wall_after": 41.787
+  },
+  {
+    "case": 618,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.714,
+    "wall_after": 40.425
+  },
+  {
+    "case": 619,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.121,
+    "wall_after": 84.289
+  },
+  {
+    "case": 620,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.022,
+    "wall_after": 1.042
+  },
+  {
+    "case": 621,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.952,
+    "wall_after": 51.952
+  },
+  {
+    "case": 622,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.232,
+    "wall_after": 52.79
+  },
+  {
+    "case": 623,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.8,
+    "wall_after": 84.761
+  },
+  {
+    "case": 624,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.287,
+    "wall_after": 41.762
+  },
+  {
+    "case": 625,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.833,
+    "wall_after": 85.497
+  },
+  {
+    "case": 626,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.756,
+    "wall_after": 0.921
+  },
+  {
+    "case": 627,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.958,
+    "wall_after": 87.143
+  },
+  {
+    "case": 628,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.078,
+    "wall_after": 40.605
+  },
+  {
+    "case": 629,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 42.448,
+    "wall_after": 91.866
+  },
+  {
+    "case": 630,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 45.567,
+    "wall_after": 41.42
+  },
+  {
+    "case": 631,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.051,
+    "wall_after": 52.05
+  },
+  {
+    "case": 632,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.838,
+    "wall_after": 41.874
+  },
+  {
+    "case": 633,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.036,
+    "wall_after": 41.157
+  },
+  {
+    "case": 634,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 2.207,
+    "wall_after": 1.21
+  },
+  {
+    "case": 635,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 88.286
+  },
+  {
+    "case": 636,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.98,
+    "wall_after": 41.307
+  },
+  {
+    "case": 637,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.839,
+    "wall_after": 1.066
+  },
+  {
+    "case": 638,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.215,
+    "wall_after": 81.957
+  },
+  {
+    "case": 639,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 2.478,
+    "wall_after": 86.166
+  },
+  {
+    "case": 640,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.98,
+    "wall_after": 81.571
+  },
+  {
+    "case": 641,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.842,
+    "wall_after": 52.14
+  },
+  {
+    "case": 642,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.091,
+    "wall_after": 0.942
+  },
+  {
+    "case": 643,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.76,
+    "wall_after": 41.365
+  },
+  {
+    "case": 644,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.862,
+    "wall_after": 1.388
+  },
+  {
+    "case": 645,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.898,
+    "wall_after": 41.327
+  },
+  {
+    "case": 646,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.416,
+    "wall_after": 41.385
+  },
+  {
+    "case": 647,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.189,
+    "wall_after": 1.043
+  },
+  {
+    "case": 648,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.773,
+    "wall_after": 67.325
+  },
+  {
+    "case": 649,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.976,
+    "wall_after": 81.681
+  },
+  {
+    "case": 650,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 4.679,
+    "wall_after": 42.089
+  },
+  {
+    "case": 651,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.212,
+    "wall_after": 1.059
+  },
+  {
+    "case": 652,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.693,
+    "wall_after": 1.235
+  },
+  {
+    "case": 653,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.858,
+    "wall_after": 0.916
+  },
+  {
+    "case": 654,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 83.067
+  },
+  {
+    "case": 655,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.937,
+    "wall_after": 1.043
+  },
+  {
+    "case": 656,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 40.33,
+    "wall_after": 85.151
+  },
+  {
+    "case": 657,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.724,
+    "wall_after": 88.436
+  },
+  {
+    "case": 658,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.568,
+    "wall_after": 1.846
+  },
+  {
+    "case": 659,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.937,
+    "wall_after": 41.721
+  },
+  {
+    "case": 660,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.298,
+    "wall_after": 41.544
+  },
+  {
+    "case": 661,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.269,
+    "wall_after": 1.07
+  },
+  {
+    "case": 662,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.862,
+    "wall_after": 1.204
+  },
+  {
+    "case": 663,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.251,
+    "wall_after": 51.588
+  },
+  {
+    "case": 664,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.718,
+    "wall_after": 51.521
+  },
+  {
+    "case": 665,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 2.691,
+    "wall_after": 84.303
+  },
+  {
+    "case": 666,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.066,
+    "wall_after": 41.288
+  },
+  {
+    "case": 667,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.015,
+    "wall_after": 51.482
+  },
+  {
+    "case": 668,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.009,
+    "wall_after": 83.12
+  },
+  {
+    "case": 669,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.14,
+    "wall_after": 84.803
+  },
+  {
+    "case": 670,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.868,
+    "wall_after": 41.237
+  },
+  {
+    "case": 671,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.022,
+    "wall_after": 84.812
+  },
+  {
+    "case": 672,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.733,
+    "wall_after": 52.744
+  },
+  {
+    "case": 673,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.925,
+    "wall_after": 82.602
+  },
+  {
+    "case": 674,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 92.525
+  },
+  {
+    "case": 675,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.079,
+    "wall_after": 81.438
+  },
+  {
+    "case": 676,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.321,
+    "wall_after": 83.457
+  },
+  {
+    "case": 677,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.996,
+    "wall_after": 84.621
+  },
+  {
+    "case": 678,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.948,
+    "wall_after": 0.892
+  },
+  {
+    "case": 679,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 40.921,
+    "wall_after": 80.907
+  },
+  {
+    "case": 680,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.936,
+    "wall_after": 53.209
+  },
+  {
+    "case": 681,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 3.466,
+    "wall_after": 80.784
+  },
+  {
+    "case": 682,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.015,
+    "wall_after": 84.249
+  },
+  {
+    "case": 683,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.941,
+    "wall_after": 52.109
+  },
+  {
+    "case": 684,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.088,
+    "wall_after": 41.692
+  },
+  {
+    "case": 685,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.929,
+    "wall_after": 41.211
+  },
+  {
+    "case": 686,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.005,
+    "wall_after": 83.495
+  },
+  {
+    "case": 687,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.944,
+    "wall_after": 85.594
+  },
+  {
+    "case": 688,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.34,
+    "wall_after": 55.121
+  },
+  {
+    "case": 689,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.987,
+    "wall_after": 41.104
+  },
+  {
+    "case": 690,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.504,
+    "wall_after": 41.484
+  },
+  {
+    "case": 691,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.989,
+    "wall_after": 82.49
+  },
+  {
+    "case": 692,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.702,
+    "wall_after": 91.699
+  },
+  {
+    "case": 693,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.325,
+    "wall_after": 81.684
+  },
+  {
+    "case": 694,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.948,
+    "wall_after": 85.468
+  },
+  {
+    "case": 695,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.272,
+    "wall_after": 53.999
+  },
+  {
+    "case": 696,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.939,
+    "wall_after": 87.861
+  },
+  {
+    "case": 697,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.781,
+    "wall_after": 41.63
+  },
+  {
+    "case": 698,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 40.808,
+    "wall_after": 90.355
+  },
+  {
+    "case": 699,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 2.345,
+    "wall_after": 41.277
+  },
+  {
+    "case": 700,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.829,
+    "wall_after": 51.927
+  },
+  {
+    "case": 701,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.773,
+    "wall_after": 41.586
+  },
+  {
+    "case": 702,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.015,
+    "wall_after": 62.353
+  },
+  {
+    "case": 703,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.998,
+    "wall_after": 41.39
+  },
+  {
+    "case": 704,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 40.845,
+    "wall_after": 84.346
+  },
+  {
+    "case": 705,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.906,
+    "wall_after": 82.778
+  },
+  {
+    "case": 706,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.743,
+    "wall_after": 86.323
+  },
+  {
+    "case": 707,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.798,
+    "wall_after": 51.407
+  },
+  {
+    "case": 708,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.114,
+    "wall_after": 41.441
+  },
+  {
+    "case": 709,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.794,
+    "wall_after": 0.782
+  },
+  {
+    "case": 710,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 40.957,
+    "wall_after": 84.221
+  },
+  {
+    "case": 711,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 40.771,
+    "wall_after": 123.077
+  },
+  {
+    "case": 712,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 41.915,
+    "wall_after": 82.836
+  },
+  {
+    "case": 713,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.18,
+    "wall_after": 1.139
+  },
+  {
+    "case": 714,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.068,
+    "wall_after": 0.922
+  },
+  {
+    "case": 715,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.776,
+    "wall_after": 0.994
+  },
+  {
+    "case": 716,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.733,
+    "wall_after": 52.966
+  },
+  {
+    "case": 717,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.473,
+    "wall_after": 84.759
+  },
+  {
+    "case": 718,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.906,
+    "wall_after": 91.133
+  },
+  {
+    "case": 719,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 84.508
+  },
+  {
+    "case": 720,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.089,
+    "wall_after": 85.595
+  },
+  {
+    "case": 721,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.772,
+    "wall_after": 83.43
+  },
+  {
+    "case": 722,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 88.818
+  },
+  {
+    "case": 723,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.834,
+    "wall_after": 82.405
+  },
+  {
+    "case": 724,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.973,
+    "wall_after": 50.396
+  },
+  {
+    "case": 725,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.411,
+    "wall_after": 0.937
+  },
+  {
+    "case": 726,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.094,
+    "wall_after": 1.025
+  },
+  {
+    "case": 727,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.982,
+    "wall_after": 41.619
+  },
+  {
+    "case": 728,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.035,
+    "wall_after": 1.075
+  },
+  {
+    "case": 729,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.069,
+    "wall_after": 42.114
+  },
+  {
+    "case": 730,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.205,
+    "wall_after": 1.017
+  },
+  {
+    "case": 731,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.038,
+    "wall_after": 1.978
+  },
+  {
+    "case": 732,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.073,
+    "wall_after": 41.908
+  },
+  {
+    "case": 733,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.12,
+    "wall_after": 41.661
+  },
+  {
+    "case": 734,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.798,
+    "wall_after": 41.674
+  },
+  {
+    "case": 735,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.467,
+    "wall_after": 41.495
+  },
+  {
+    "case": 736,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.795,
+    "wall_after": 41.303
+  },
+  {
+    "case": 737,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.786,
+    "wall_after": 0.842
+  },
+  {
+    "case": 738,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.1,
+    "wall_after": 0.934
+  },
+  {
+    "case": 739,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.4,
+    "wall_after": 43.382
+  },
+  {
+    "case": 740,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.069,
+    "wall_after": 40.316
+  },
+  {
+    "case": 741,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.849,
+    "wall_after": 52.191
+  },
+  {
+    "case": 742,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.338,
+    "wall_after": 83.717
+  },
+  {
+    "case": 743,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.52,
+    "wall_after": 90.782
+  },
+  {
+    "case": 744,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.451,
+    "wall_after": 93.371
+  },
+  {
+    "case": 745,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.9,
+    "wall_after": 0.859
+  },
+  {
+    "case": 746,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.059,
+    "wall_after": 42.121
+  },
+  {
+    "case": 747,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.815,
+    "wall_after": 52.124
+  },
+  {
+    "case": 748,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.071,
+    "wall_after": 85.593
+  },
+  {
+    "case": 749,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.221,
+    "wall_after": 41.403
+  },
+  {
+    "case": 750,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.958,
+    "wall_after": 41.538
+  },
+  {
+    "case": 751,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.201,
+    "wall_after": 41.555
+  },
+  {
+    "case": 752,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.258,
+    "wall_after": 1.149
+  },
+  {
+    "case": 753,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.968,
+    "wall_after": 41.162
+  },
+  {
+    "case": 754,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 3.181,
+    "wall_after": 51.674
+  },
+  {
+    "case": 755,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.03,
+    "wall_after": 41.316
+  },
+  {
+    "case": 756,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.071,
+    "wall_after": 85.354
+  },
+  {
+    "case": 757,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.926,
+    "wall_after": 41.159
+  },
+  {
+    "case": 758,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.353,
+    "wall_after": 42.262
+  },
+  {
+    "case": 759,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.854,
+    "wall_after": 41.283
+  },
+  {
+    "case": 760,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.963,
+    "wall_after": 91.312
+  },
+  {
+    "case": 761,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.126,
+    "wall_after": 86.344
+  },
+  {
+    "case": 762,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.808,
+    "wall_after": 89.743
+  },
+  {
+    "case": 763,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.73,
+    "wall_after": 52.008
+  },
+  {
+    "case": 764,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.123,
+    "wall_after": 81.894
+  },
+  {
+    "case": 765,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.939,
+    "wall_after": 56.46
+  },
+  {
+    "case": 766,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.93,
+    "wall_after": 89.716
+  },
+  {
+    "case": 767,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.758,
+    "wall_after": 42.357
+  },
+  {
+    "case": 768,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.067,
+    "wall_after": 88.41
+  },
+  {
+    "case": 769,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 38.219,
+    "wall_after": 41.326
+  },
+  {
+    "case": 770,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.796,
+    "wall_after": 123.241
+  },
+  {
+    "case": 771,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.923,
+    "wall_after": 42.996
+  },
+  {
+    "case": 772,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.23,
+    "wall_after": 41.566
+  },
+  {
+    "case": 773,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 87.939
+  },
+  {
+    "case": 774,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.274,
+    "wall_after": 81.269
+  },
+  {
+    "case": 775,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.077,
+    "wall_after": 43.204
+  },
+  {
+    "case": 776,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.034,
+    "wall_after": 41.43
+  },
+  {
+    "case": 777,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.002,
+    "wall_after": 81.769
+  },
+  {
+    "case": 778,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.9,
+    "wall_after": 41.166
+  },
+  {
+    "case": 779,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.907,
+    "wall_after": 0.695
+  },
+  {
+    "case": 780,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.902,
+    "wall_after": 41.906
+  },
+  {
+    "case": 781,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.01,
+    "wall_after": 85.604
+  },
+  {
+    "case": 782,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.943,
+    "wall_after": 1.208
+  },
+  {
+    "case": 783,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.821,
+    "wall_after": 0.976
+  },
+  {
+    "case": 784,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.011,
+    "wall_after": 40.422
+  },
+  {
+    "case": 785,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.173,
+    "wall_after": 51.792
+  },
+  {
+    "case": 786,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.139,
+    "wall_after": 41.558
+  },
+  {
+    "case": 787,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.559,
+    "wall_after": 0.825
+  },
+  {
+    "case": 788,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 41.89
+  },
+  {
+    "case": 789,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.106,
+    "wall_after": 41.222
+  },
+  {
+    "case": 790,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.478,
+    "wall_after": 41.174
+  },
+  {
+    "case": 791,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.041,
+    "wall_after": 41.693
+  },
+  {
+    "case": 792,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.243,
+    "wall_after": 0.983
+  },
+  {
+    "case": 793,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.852,
+    "wall_after": 90.055
+  },
+  {
+    "case": 794,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.084,
+    "wall_after": 43.402
+  },
+  {
+    "case": 795,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.295,
+    "wall_after": 1.075
+  },
+  {
+    "case": 796,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.941,
+    "wall_after": 55.418
+  },
+  {
+    "case": 797,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.079,
+    "wall_after": 41.518
+  },
+  {
+    "case": 798,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.874,
+    "wall_after": 41.666
+  },
+  {
+    "case": 799,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.688,
+    "wall_after": 0.815
+  },
+  {
+    "case": 800,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 11.432,
+    "wall_after": 41.905
+  },
+  {
+    "case": 801,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 40.436,
+    "wall_after": 87.489
+  },
+  {
+    "case": 802,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.96,
+    "wall_after": 41.657
+  },
+  {
+    "case": 803,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.382,
+    "wall_after": 52.375
+  },
+  {
+    "case": 804,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.856,
+    "wall_after": 86.988
+  },
+  {
+    "case": 805,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.396,
+    "wall_after": 89.521
+  },
+  {
+    "case": 806,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.965,
+    "wall_after": 41.424
+  },
+  {
+    "case": 807,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.044,
+    "wall_after": 0.881
+  },
+  {
+    "case": 808,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.242,
+    "wall_after": 86.403
+  },
+  {
+    "case": 809,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.893,
+    "wall_after": 83.551
+  },
+  {
+    "case": 810,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.347,
+    "wall_after": 41.578
+  },
+  {
+    "case": 811,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.13,
+    "wall_after": 52.537
+  },
+  {
+    "case": 812,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.915,
+    "wall_after": 41.755
+  },
+  {
+    "case": 813,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.064,
+    "wall_after": 83.02
+  },
+  {
+    "case": 814,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.218,
+    "wall_after": 52.379
+  },
+  {
+    "case": 815,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.576,
+    "wall_after": 41.238
+  },
+  {
+    "case": 816,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 4.723,
+    "wall_after": 54.258
+  },
+  {
+    "case": 817,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.878,
+    "wall_after": 1.093
+  },
+  {
+    "case": 818,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 3.783,
+    "wall_after": 41.315
+  },
+  {
+    "case": 819,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.91,
+    "wall_after": 83.751
+  },
+  {
+    "case": 820,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 41.094
+  },
+  {
+    "case": 821,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.977,
+    "wall_after": 41.525
+  },
+  {
+    "case": 822,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.174,
+    "wall_after": 83.776
+  },
+  {
+    "case": 823,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.888,
+    "wall_after": 89.305
+  },
+  {
+    "case": 824,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 42.162,
+    "wall_after": 41.246
+  },
+  {
+    "case": 825,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.809,
+    "wall_after": 41.073
+  },
+  {
+    "case": 826,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.516,
+    "wall_after": 42.025
+  },
+  {
+    "case": 827,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.972,
+    "wall_after": 41.895
+  },
+  {
+    "case": 828,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.894,
+    "wall_after": 41.286
+  },
+  {
+    "case": 829,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.961,
+    "wall_after": 41.476
+  },
+  {
+    "case": 830,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.615,
+    "wall_after": 40.989
+  },
+  {
+    "case": 831,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.83,
+    "wall_after": 42.107
+  },
+  {
+    "case": 832,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 41.121,
+    "wall_after": 86.045
+  },
+  {
+    "case": 833,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.912,
+    "wall_after": 41.481
+  },
+  {
+    "case": 834,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.281,
+    "wall_after": 84.001
+  },
+  {
+    "case": 835,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.004,
+    "wall_after": 83.594
+  },
+  {
+    "case": 836,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 85.818
+  },
+  {
+    "case": 837,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.96,
+    "wall_after": 0.954
+  },
+  {
+    "case": 838,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.145,
+    "wall_after": 0.747
+  },
+  {
+    "case": 839,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.167,
+    "wall_after": 41.594
+  },
+  {
+    "case": 840,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.019,
+    "wall_after": 0.84
+  },
+  {
+    "case": 841,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.271,
+    "wall_after": 41.512
+  },
+  {
+    "case": 842,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.144,
+    "wall_after": 86.216
+  },
+  {
+    "case": 843,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.111,
+    "wall_after": 51.485
+  },
+  {
+    "case": 844,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 2.035,
+    "wall_after": 41.803
+  },
+  {
+    "case": 845,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.176,
+    "wall_after": 54.84
+  },
+  {
+    "case": 846,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.646,
+    "wall_after": 41.488
+  },
+  {
+    "case": 847,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 2.423,
+    "wall_after": 84.806
+  },
+  {
+    "case": 848,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.755,
+    "wall_after": 40.971
+  },
+  {
+    "case": 849,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.41,
+    "wall_after": 51.1
+  },
+  {
+    "case": 850,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.88,
+    "wall_after": 81.645
+  },
+  {
+    "case": 851,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 7.362,
+    "wall_after": 41.527
+  },
+  {
+    "case": 852,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.728,
+    "wall_after": 41.429
+  },
+  {
+    "case": 853,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.191,
+    "wall_after": 87.943
+  },
+  {
+    "case": 854,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.841,
+    "wall_after": 0.856
+  },
+  {
+    "case": 855,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.609,
+    "wall_after": 1.149
+  },
+  {
+    "case": 856,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.84,
+    "wall_after": 41.357
+  },
+  {
+    "case": 857,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.231,
+    "wall_after": 41.575
+  },
+  {
+    "case": 858,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.263,
+    "wall_after": 51.366
+  },
+  {
+    "case": 859,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.963,
+    "wall_after": 0.722
+  },
+  {
+    "case": 860,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.112,
+    "wall_after": 60.563
+  },
+  {
+    "case": 861,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.907,
+    "wall_after": 41.267
+  },
+  {
+    "case": 862,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.885,
+    "wall_after": 42.029
+  },
+  {
+    "case": 863,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.148,
+    "wall_after": 0.797
+  },
+  {
+    "case": 864,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.893,
+    "wall_after": 41.525
+  },
+  {
+    "case": 865,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.96,
+    "wall_after": 42.696
+  },
+  {
+    "case": 866,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.222,
+    "wall_after": 41.685
+  },
+  {
+    "case": 867,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.746,
+    "wall_after": 86.003
+  },
+  {
+    "case": 868,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.765,
+    "wall_after": 90.072
+  },
+  {
+    "case": 869,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.069,
+    "wall_after": 41.512
+  },
+  {
+    "case": 870,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.03,
+    "wall_after": 84.382
+  },
+  {
+    "case": 871,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.82,
+    "wall_after": 53.096
+  },
+  {
+    "case": 872,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.785,
+    "wall_after": 42.58
+  },
+  {
+    "case": 873,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.051,
+    "wall_after": 41.44
+  },
+  {
+    "case": 874,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.001,
+    "wall_after": 88.667
+  },
+  {
+    "case": 875,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.793,
+    "wall_after": 83.94
+  },
+  {
+    "case": 876,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.663,
+    "wall_after": 41.666
+  },
+  {
+    "case": 877,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.853,
+    "wall_after": 41.606
+  },
+  {
+    "case": 878,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.007,
+    "wall_after": 51.969
+  },
+  {
+    "case": 879,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 82.148
+  },
+  {
+    "case": 880,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.066,
+    "wall_after": 82.431
+  },
+  {
+    "case": 881,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.751,
+    "wall_after": 0.854
+  },
+  {
+    "case": 882,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.037,
+    "wall_after": 41.632
+  },
+  {
+    "case": 883,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.924,
+    "wall_after": 1.511
+  },
+  {
+    "case": 884,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 40.451,
+    "wall_after": 83.938
+  },
+  {
+    "case": 885,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.869,
+    "wall_after": 51.909
+  },
+  {
+    "case": 886,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.768,
+    "wall_after": 53.943
+  },
+  {
+    "case": 887,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.807,
+    "wall_after": 52.501
+  },
+  {
+    "case": 888,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.387,
+    "wall_after": 83.427
+  },
+  {
+    "case": 889,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.658,
+    "wall_after": 82.482
+  },
+  {
+    "case": 890,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.862,
+    "wall_after": 41.275
+  },
+  {
+    "case": 891,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.009,
+    "wall_after": 51.936
+  },
+  {
+    "case": 892,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.01,
+    "wall_after": 86.369
+  },
+  {
+    "case": 893,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.908,
+    "wall_after": 41.159
+  },
+  {
+    "case": 894,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.007,
+    "wall_after": 41.285
+  },
+  {
+    "case": 895,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.531,
+    "wall_after": 41.476
+  },
+  {
+    "case": 896,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.126,
+    "wall_after": 41.384
+  },
+  {
+    "case": 897,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.202,
+    "wall_after": 0.969
+  },
+  {
+    "case": 898,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 40.478,
+    "wall_after": 84.821
+  },
+  {
+    "case": 899,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.911,
+    "wall_after": 40.664
+  },
+  {
+    "case": 900,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.771,
+    "wall_after": 42.031
+  },
+  {
+    "case": 901,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.023,
+    "wall_after": 41.452
+  },
+  {
+    "case": 902,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.645,
+    "wall_after": 41.592
+  },
+  {
+    "case": 903,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.139,
+    "wall_after": 81.282
+  },
+  {
+    "case": 904,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.434,
+    "wall_after": 41.371
+  },
+  {
+    "case": 905,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.961,
+    "wall_after": 0.822
+  },
+  {
+    "case": 906,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.195,
+    "wall_after": 41.788
+  },
+  {
+    "case": 907,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.826,
+    "wall_after": 41.41
+  },
+  {
+    "case": 908,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 6.39,
+    "wall_after": 1.159
+  },
+  {
+    "case": 909,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 41.933
+  },
+  {
+    "case": 910,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.751,
+    "wall_after": 41.299
+  },
+  {
+    "case": 911,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.933,
+    "wall_after": 42.118
+  },
+  {
+    "case": 912,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.588,
+    "wall_after": 41.663
+  },
+  {
+    "case": 913,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.965,
+    "wall_after": 0.93
+  },
+  {
+    "case": 914,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.157,
+    "wall_after": 0.978
+  },
+  {
+    "case": 915,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.007,
+    "wall_after": 81.115
+  },
+  {
+    "case": 916,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.84,
+    "wall_after": 81.183
+  },
+  {
+    "case": 917,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.474,
+    "wall_after": 41.505
+  },
+  {
+    "case": 918,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.034,
+    "wall_after": 0.925
+  },
+  {
+    "case": 919,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.084,
+    "wall_after": 41.384
+  },
+  {
+    "case": 920,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.89,
+    "wall_after": 0.821
+  },
+  {
+    "case": 921,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.844,
+    "wall_after": 91.51
+  },
+  {
+    "case": 922,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.016,
+    "wall_after": 51.804
+  },
+  {
+    "case": 923,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.796,
+    "wall_after": 91.791
+  },
+  {
+    "case": 924,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.089,
+    "wall_after": 41.583
+  },
+  {
+    "case": 925,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.259,
+    "wall_after": 51.511
+  },
+  {
+    "case": 926,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.511,
+    "wall_after": 55.109
+  },
+  {
+    "case": 927,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.91,
+    "wall_after": 41.152
+  },
+  {
+    "case": 928,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.423,
+    "wall_after": 2.586
+  },
+  {
+    "case": 929,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.8,
+    "wall_after": 0.761
+  },
+  {
+    "case": 930,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.156,
+    "wall_after": 41.933
+  },
+  {
+    "case": 931,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.932,
+    "wall_after": 81.91
+  },
+  {
+    "case": 932,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.063,
+    "wall_after": 1.056
+  },
+  {
+    "case": 933,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.13,
+    "wall_after": 51.79
+  },
+  {
+    "case": 934,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.164,
+    "wall_after": 0.876
+  },
+  {
+    "case": 935,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.995,
+    "wall_after": 1.357
+  },
+  {
+    "case": 936,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.0,
+    "wall_after": 90.357
+  },
+  {
+    "case": 937,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.014,
+    "wall_after": 42.056
+  },
+  {
+    "case": 938,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.814,
+    "wall_after": 42.596
+  },
+  {
+    "case": 939,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.86,
+    "wall_after": 1.004
+  },
+  {
+    "case": 940,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.157,
+    "wall_after": 0.763
+  },
+  {
+    "case": 941,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.386,
+    "wall_after": 41.2
+  },
+  {
+    "case": 942,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.245,
+    "wall_after": 41.673
+  },
+  {
+    "case": 943,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.138,
+    "wall_after": 41.339
+  },
+  {
+    "case": 944,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.146,
+    "wall_after": 41.432
+  },
+  {
+    "case": 945,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.321,
+    "wall_after": 41.433
+  },
+  {
+    "case": 946,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.833,
+    "wall_after": 0.906
+  },
+  {
+    "case": 947,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.188,
+    "wall_after": 41.659
+  },
+  {
+    "case": 948,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.849,
+    "wall_after": 41.359
+  },
+  {
+    "case": 949,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.006,
+    "wall_after": 42.005
+  },
+  {
+    "case": 950,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.807,
+    "wall_after": 52.098
+  },
+  {
+    "case": 951,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 3.048,
+    "wall_after": 38.715
+  },
+  {
+    "case": 952,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.337,
+    "wall_after": 40.428
+  },
+  {
+    "case": 953,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 40.443,
+    "wall_after": 84.648
+  },
+  {
+    "case": 954,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.028,
+    "wall_after": 82.474
+  },
+  {
+    "case": 955,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.769,
+    "wall_after": 41.719
+  },
+  {
+    "case": 956,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.802,
+    "wall_after": 0.999
+  },
+  {
+    "case": 957,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.869,
+    "wall_after": 85.01
+  },
+  {
+    "case": 958,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.262,
+    "wall_after": 84.958
+  },
+  {
+    "case": 959,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.906,
+    "wall_after": 41.655
+  },
+  {
+    "case": 960,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.824,
+    "wall_after": 41.671
+  },
+  {
+    "case": 961,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.724,
+    "wall_after": 41.443
+  },
+  {
+    "case": 962,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.995,
+    "wall_after": 80.968
+  },
+  {
+    "case": 963,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.175,
+    "wall_after": 41.25
+  },
+  {
+    "case": 964,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.085,
+    "wall_after": 41.689
+  },
+  {
+    "case": 965,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.069,
+    "wall_after": 41.548
+  },
+  {
+    "case": 966,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.83,
+    "wall_after": 89.117
+  },
+  {
+    "case": 967,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.275,
+    "wall_after": 41.395
+  },
+  {
+    "case": 968,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.536,
+    "wall_after": 41.339
+  },
+  {
+    "case": 969,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.779,
+    "wall_after": 2.322
+  },
+  {
+    "case": 970,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.027,
+    "wall_after": 42.518
+  },
+  {
+    "case": 971,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.273,
+    "wall_after": 51.968
+  },
+  {
+    "case": 972,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 40.887,
+    "wall_after": 83.877
+  },
+  {
+    "case": 973,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 40.81,
+    "wall_after": 86.798
+  },
+  {
+    "case": 974,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.87,
+    "wall_after": 2.013
+  },
+  {
+    "case": 975,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 41.245,
+    "wall_after": 91.505
+  },
+  {
+    "case": 976,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.31,
+    "wall_after": 51.639
+  },
+  {
+    "case": 977,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.976,
+    "wall_after": 0.942
+  },
+  {
+    "case": 978,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.884,
+    "wall_after": 41.379
+  },
+  {
+    "case": 979,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.964,
+    "wall_after": 0.786
+  },
+  {
+    "case": 980,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 41.807,
+    "wall_after": 81.654
+  },
+  {
+    "case": 981,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.014,
+    "wall_after": 86.079
+  },
+  {
+    "case": 982,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.874,
+    "wall_after": 86.757
+  },
+  {
+    "case": 983,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.176,
+    "wall_after": 82.566
+  },
+  {
+    "case": 984,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.98,
+    "wall_after": 41.593
+  },
+  {
+    "case": 985,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.98,
+    "wall_after": 0.799
+  },
+  {
+    "case": 986,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.484,
+    "wall_after": 41.637
+  },
+  {
+    "case": 987,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.956,
+    "wall_after": 85.211
+  },
+  {
+    "case": 988,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.027,
+    "wall_after": 86.791
+  },
+  {
+    "case": 989,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 39.872,
+    "wall_after": 51.678
+  },
+  {
+    "case": 990,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.0,
+    "wall_after": 83.379
+  },
+  {
+    "case": 991,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.158,
+    "wall_after": 41.239
+  },
+  {
+    "case": 992,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 2.99,
+    "wall_after": 42.297
+  },
+  {
+    "case": 993,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.134,
+    "wall_after": 41.191
+  },
+  {
+    "case": 994,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.809,
+    "wall_after": 41.354
+  },
+  {
+    "case": 995,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.968,
+    "wall_after": 0.849
+  },
+  {
+    "case": 996,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.723,
+    "wall_after": 41.49
+  },
+  {
+    "case": 997,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.977,
+    "wall_after": 41.111
+  },
+  {
+    "case": 998,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.404,
+    "wall_after": 41.345
+  },
+  {
+    "case": 999,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.867,
+    "wall_after": 84.762
+  },
+  {
+    "case": 1000,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.754,
+    "wall_after": 53.486
+  },
+  {
+    "case": 1001,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.22,
+    "wall_after": 1.425
+  },
+  {
+    "case": 1002,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.333,
+    "wall_after": 52.007
+  },
+  {
+    "case": 1003,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.025,
+    "wall_after": 0.975
+  },
+  {
+    "case": 1004,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.964,
+    "wall_after": 51.619
+  },
+  {
+    "case": 1005,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.852,
+    "wall_after": 41.448
+  },
+  {
+    "case": 1006,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.859,
+    "wall_after": 84.283
+  },
+  {
+    "case": 1007,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.85,
+    "wall_after": 40.643
+  },
+  {
+    "case": 1008,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.058,
+    "wall_after": 44.128
+  },
+  {
+    "case": 1009,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.136,
+    "wall_after": 0.933
+  },
+  {
+    "case": 1010,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.95,
+    "wall_after": 88.409
+  },
+  {
+    "case": 1011,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.91,
+    "wall_after": 58.239
+  },
+  {
+    "case": 1012,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.063,
+    "wall_after": 1.394
+  },
+  {
+    "case": 1013,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.791,
+    "wall_after": 41.413
+  },
+  {
+    "case": 1014,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.258,
+    "wall_after": 84.058
+  },
+  {
+    "case": 1015,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.232,
+    "wall_after": 51.623
+  },
+  {
+    "case": 1016,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.996,
+    "wall_after": 1.168
+  },
+  {
+    "case": 1017,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.022,
+    "wall_after": 84.97
+  },
+  {
+    "case": 1018,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.038,
+    "wall_after": 91.096
+  },
+  {
+    "case": 1019,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.356,
+    "wall_after": 41.534
+  },
+  {
+    "case": 1020,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.79,
+    "wall_after": 41.567
+  },
+  {
+    "case": 1021,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.474,
+    "wall_after": 82.123
+  },
+  {
+    "case": 1022,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 2.098,
+    "wall_after": 0.812
+  },
+  {
+    "case": 1023,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.854,
+    "wall_after": 51.637
+  },
+  {
+    "case": 1024,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.814,
+    "wall_after": 41.789
+  },
+  {
+    "case": 1025,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.012,
+    "wall_after": 84.273
+  },
+  {
+    "case": 1026,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.077,
+    "wall_after": 41.55
+  },
+  {
+    "case": 1027,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.761,
+    "wall_after": 40.77
+  },
+  {
+    "case": 1028,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.092,
+    "wall_after": 1.394
+  },
+  {
+    "case": 1029,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.032,
+    "wall_after": 41.406
+  },
+  {
+    "case": 1030,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.805,
+    "wall_after": 124.474
+  },
+  {
+    "case": 1031,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.871,
+    "wall_after": 52.158
+  },
+  {
+    "case": 1032,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.0,
+    "wall_after": 53.882
+  },
+  {
+    "case": 1033,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.954,
+    "wall_after": 41.986
+  },
+  {
+    "case": 1034,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.655,
+    "wall_after": 0.933
+  },
+  {
+    "case": 1035,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.585,
+    "wall_after": 52.227
+  },
+  {
+    "case": 1036,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.959,
+    "wall_after": 51.697
+  },
+  {
+    "case": 1037,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.2,
+    "wall_after": 51.209
+  },
+  {
+    "case": 1038,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.911,
+    "wall_after": 41.372
+  },
+  {
+    "case": 1039,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.239,
+    "wall_after": 41.716
+  },
+  {
+    "case": 1040,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 40.813,
+    "wall_after": 86.745
+  },
+  {
+    "case": 1041,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 41.363,
+    "wall_after": 87.887
+  },
+  {
+    "case": 1042,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.939,
+    "wall_after": 41.491
+  },
+  {
+    "case": 1043,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.947,
+    "wall_after": 41.414
+  },
+  {
+    "case": 1044,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.825,
+    "wall_after": 41.4
+  },
+  {
+    "case": 1045,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.176,
+    "wall_after": 0.946
+  },
+  {
+    "case": 1046,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.16,
+    "wall_after": 85.174
+  },
+  {
+    "case": 1047,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.794,
+    "wall_after": 83.872
+  },
+  {
+    "case": 1048,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 41.326
+  },
+  {
+    "case": 1049,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.901,
+    "wall_after": 81.172
+  },
+  {
+    "case": 1050,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.896,
+    "wall_after": 40.846
+  },
+  {
+    "case": 1051,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.942,
+    "wall_after": 88.944
+  },
+  {
+    "case": 1052,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.7,
+    "wall_after": 41.476
+  },
+  {
+    "case": 1053,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.013,
+    "wall_after": 0.968
+  },
+  {
+    "case": 1054,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.61,
+    "wall_after": 41.854
+  },
+  {
+    "case": 1055,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 41.001,
+    "wall_after": 91.394
+  },
+  {
+    "case": 1056,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 2.756,
+    "wall_after": 52.237
+  },
+  {
+    "case": 1057,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.914,
+    "wall_after": 41.334
+  },
+  {
+    "case": 1058,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.128,
+    "wall_after": 84.393
+  },
+  {
+    "case": 1059,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.861,
+    "wall_after": 0.883
+  },
+  {
+    "case": 1060,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.903,
+    "wall_after": 41.185
+  },
+  {
+    "case": 1061,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 41.443
+  },
+  {
+    "case": 1062,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 3.327,
+    "wall_after": 0.951
+  },
+  {
+    "case": 1063,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.795,
+    "wall_after": 42.36
+  },
+  {
+    "case": 1064,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.778,
+    "wall_after": 81.597
+  },
+  {
+    "case": 1065,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.866,
+    "wall_after": 92.553
+  },
+  {
+    "case": 1066,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.084,
+    "wall_after": 2.017
+  },
+  {
+    "case": 1067,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.161,
+    "wall_after": 41.308
+  },
+  {
+    "case": 1068,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.039,
+    "wall_after": 80.686
+  },
+  {
+    "case": 1069,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.425,
+    "wall_after": 0.922
+  },
+  {
+    "case": 1070,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.767,
+    "wall_after": 0.775
+  },
+  {
+    "case": 1071,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.881,
+    "wall_after": 41.577
+  },
+  {
+    "case": 1072,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.04,
+    "wall_after": 51.935
+  },
+  {
+    "case": 1073,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.007,
+    "wall_after": 40.476
+  },
+  {
+    "case": 1074,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.292,
+    "wall_after": 1.208
+  },
+  {
+    "case": 1075,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.824,
+    "wall_after": 41.199
+  },
+  {
+    "case": 1076,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 41.171,
+    "wall_after": 85.9
+  },
+  {
+    "case": 1077,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.87,
+    "wall_after": 41.925
+  },
+  {
+    "case": 1078,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 42.323,
+    "wall_after": 41.736
+  },
+  {
+    "case": 1079,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.799,
+    "wall_after": 41.763
+  },
+  {
+    "case": 1080,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.722,
+    "wall_after": 41.784
+  },
+  {
+    "case": 1081,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.804,
+    "wall_after": 51.356
+  },
+  {
+    "case": 1082,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.024,
+    "wall_after": 0.76
+  },
+  {
+    "case": 1083,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.962,
+    "wall_after": 83.12
+  },
+  {
+    "case": 1084,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.36,
+    "wall_after": 52.957
+  },
+  {
+    "case": 1085,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.707,
+    "wall_after": 1.37
+  },
+  {
+    "case": 1086,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.897,
+    "wall_after": 41.454
+  },
+  {
+    "case": 1087,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.003,
+    "wall_after": 41.519
+  },
+  {
+    "case": 1088,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.183,
+    "wall_after": 52.173
+  },
+  {
+    "case": 1089,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.896,
+    "wall_after": 86.311
+  },
+  {
+    "case": 1090,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.576,
+    "wall_after": 85.173
+  },
+  {
+    "case": 1091,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.03,
+    "wall_after": 41.122
+  },
+  {
+    "case": 1092,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.215,
+    "wall_after": 41.471
+  },
+  {
+    "case": 1093,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.709,
+    "wall_after": 80.628
+  },
+  {
+    "case": 1094,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.828,
+    "wall_after": 0.875
+  },
+  {
+    "case": 1095,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.293,
+    "wall_after": 87.522
+  },
+  {
+    "case": 1096,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.575,
+    "wall_after": 41.944
+  },
+  {
+    "case": 1097,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.085,
+    "wall_after": 85.797
+  },
+  {
+    "case": 1098,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.931,
+    "wall_after": 41.629
+  },
+  {
+    "case": 1099,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.901,
+    "wall_after": 41.81
+  },
+  {
+    "case": 1100,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.296,
+    "wall_after": 51.693
+  },
+  {
+    "case": 1101,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.941,
+    "wall_after": 41.307
+  },
+  {
+    "case": 1102,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 2.079,
+    "wall_after": 87.688
+  },
+  {
+    "case": 1103,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.719,
+    "wall_after": 88.028
+  },
+  {
+    "case": 1104,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.873,
+    "wall_after": 51.818
+  },
+  {
+    "case": 1105,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.956,
+    "wall_after": 51.709
+  },
+  {
+    "case": 1106,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.315,
+    "wall_after": 51.485
+  },
+  {
+    "case": 1107,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.791,
+    "wall_after": 88.179
+  },
+  {
+    "case": 1108,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 2.892,
+    "wall_after": 41.446
+  },
+  {
+    "case": 1109,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.924,
+    "wall_after": 82.164
+  },
+  {
+    "case": 1110,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.727,
+    "wall_after": 51.588
+  },
+  {
+    "case": 1111,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.211,
+    "wall_after": 1.378
+  },
+  {
+    "case": 1112,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.031,
+    "wall_after": 82.698
+  },
+  {
+    "case": 1113,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.255,
+    "wall_after": 41.857
+  },
+  {
+    "case": 1114,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.263,
+    "wall_after": 0.876
+  },
+  {
+    "case": 1115,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.725,
+    "wall_after": 40.601
+  },
+  {
+    "case": 1116,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.75,
+    "wall_after": 81.429
+  },
+  {
+    "case": 1117,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.333,
+    "wall_after": 1.373
+  },
+  {
+    "case": 1118,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.815,
+    "wall_after": 81.824
+  },
+  {
+    "case": 1119,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.038,
+    "wall_after": 87.709
+  },
+  {
+    "case": 1120,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.855,
+    "wall_after": 51.681
+  },
+  {
+    "case": 1121,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.138,
+    "wall_after": 42.692
+  },
+  {
+    "case": 1122,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.989,
+    "wall_after": 41.428
+  },
+  {
+    "case": 1123,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.976,
+    "wall_after": 41.698
+  },
+  {
+    "case": 1124,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.188,
+    "wall_after": 51.318
+  },
+  {
+    "case": 1125,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.317,
+    "wall_after": 42.876
+  },
+  {
+    "case": 1126,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.554,
+    "wall_after": 52.355
+  },
+  {
+    "case": 1127,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.974,
+    "wall_after": 41.229
+  },
+  {
+    "case": 1128,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.155,
+    "wall_after": 83.107
+  },
+  {
+    "case": 1129,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.035,
+    "wall_after": 83.784
+  },
+  {
+    "case": 1130,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.949,
+    "wall_after": 52.025
+  },
+  {
+    "case": 1131,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.904,
+    "wall_after": 83.785
+  },
+  {
+    "case": 1132,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.367,
+    "wall_after": 41.984
+  },
+  {
+    "case": 1133,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.213,
+    "wall_after": 83.266
+  },
+  {
+    "case": 1134,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 2.28,
+    "wall_after": 84.622
+  },
+  {
+    "case": 1135,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.012,
+    "wall_after": 41.261
+  },
+  {
+    "case": 1136,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.938,
+    "wall_after": 51.984
+  },
+  {
+    "case": 1137,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.194,
+    "wall_after": 126.478
+  },
+  {
+    "case": 1138,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.905,
+    "wall_after": 41.636
+  },
+  {
+    "case": 1139,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.888,
+    "wall_after": 41.304
+  },
+  {
+    "case": 1140,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.991,
+    "wall_after": 41.543
+  },
+  {
+    "case": 1141,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 41.556,
+    "wall_after": 85.632
+  },
+  {
+    "case": 1142,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.049,
+    "wall_after": 41.305
+  },
+  {
+    "case": 1143,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.797,
+    "wall_after": 83.79
+  },
+  {
+    "case": 1144,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.173,
+    "wall_after": 51.599
+  },
+  {
+    "case": 1145,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.127,
+    "wall_after": 41.429
+  },
+  {
+    "case": 1146,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.859,
+    "wall_after": 87.706
+  },
+  {
+    "case": 1147,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.105,
+    "wall_after": 41.76
+  },
+  {
+    "case": 1148,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.831,
+    "wall_after": 82.977
+  },
+  {
+    "case": 1149,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.946,
+    "wall_after": 1.031
+  },
+  {
+    "case": 1150,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.862,
+    "wall_after": 41.141
+  },
+  {
+    "case": 1151,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 39.714,
+    "wall_after": 41.501
+  },
+  {
+    "case": 1152,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.802,
+    "wall_after": 51.412
+  },
+  {
+    "case": 1153,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.666,
+    "wall_after": 0.655
+  },
+  {
+    "case": 1154,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.739,
+    "wall_after": 41.189
+  },
+  {
+    "case": 1155,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.199,
+    "wall_after": 81.027
+  },
+  {
+    "case": 1156,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.295,
+    "wall_after": 41.45
+  },
+  {
+    "case": 1157,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.771,
+    "wall_after": 41.234
+  },
+  {
+    "case": 1158,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 3.55,
+    "wall_after": 83.48
+  },
+  {
+    "case": 1159,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.284,
+    "wall_after": 51.314
+  },
+  {
+    "case": 1160,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.213,
+    "wall_after": 84.67
+  },
+  {
+    "case": 1161,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.276,
+    "wall_after": 86.524
+  },
+  {
+    "case": 1162,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.851,
+    "wall_after": 41.274
+  },
+  {
+    "case": 1163,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.033,
+    "wall_after": 51.75
+  },
+  {
+    "case": 1164,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.779,
+    "wall_after": 41.705
+  },
+  {
+    "case": 1165,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.157,
+    "wall_after": 41.669
+  },
+  {
+    "case": 1166,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 2.504,
+    "wall_after": 83.77
+  },
+  {
+    "case": 1167,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.877,
+    "wall_after": 52.396
+  },
+  {
+    "case": 1168,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.796,
+    "wall_after": 92.135
+  },
+  {
+    "case": 1169,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.125,
+    "wall_after": 41.935
+  },
+  {
+    "case": 1170,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.695,
+    "wall_after": 41.238
+  },
+  {
+    "case": 1171,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.167,
+    "wall_after": 41.385
+  },
+  {
+    "case": 1172,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.364,
+    "wall_after": 1.658
+  },
+  {
+    "case": 1173,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.04,
+    "wall_after": 87.32
+  },
+  {
+    "case": 1174,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.488,
+    "wall_after": 51.949
+  },
+  {
+    "case": 1175,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.452,
+    "wall_after": 51.763
+  },
+  {
+    "case": 1176,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 40.277,
+    "wall_after": 92.277
+  },
+  {
+    "case": 1177,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.784,
+    "wall_after": 41.266
+  },
+  {
+    "case": 1178,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.939,
+    "wall_after": 87.374
+  },
+  {
+    "case": 1179,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.009,
+    "wall_after": 52.335
+  },
+  {
+    "case": 1180,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 0.649,
+    "wall_after": 44.222
+  },
+  {
+    "case": 1181,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.882,
+    "wall_after": 81.516
+  },
+  {
+    "case": 1182,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.042,
+    "wall_after": 42.189
+  },
+  {
+    "case": 1183,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.87,
+    "wall_after": 91.997
+  },
+  {
+    "case": 1184,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.361,
+    "wall_after": 51.31
+  },
+  {
+    "case": 1185,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 4.047,
+    "wall_after": 43.389
+  },
+  {
+    "case": 1186,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 1.078,
+    "wall_after": 41.573
+  },
+  {
+    "case": 1187,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 0.897,
+    "wall_after": 51.946
+  },
+  {
+    "case": 1188,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.198,
+    "wall_after": 41.387
+  },
+  {
+    "case": 1189,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 2.047,
+    "wall_after": 45.535
+  },
+  {
+    "case": 1190,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.284,
+    "wall_after": 45.86
+  },
+  {
+    "case": 1191,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.73,
+    "wall_after": 1.235
+  },
+  {
+    "case": 1192,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.125,
+    "wall_after": 41.547
+  },
+  {
+    "case": 1193,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.869,
+    "wall_after": 40.893
+  },
+  {
+    "case": 1194,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.134,
+    "wall_after": 86.688
+  },
+  {
+    "case": 1195,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 0.997,
+    "wall_after": 86.071
+  },
+  {
+    "case": 1196,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.996,
+    "wall_after": 81.104
+  },
+  {
+    "case": 1197,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.809,
+    "wall_after": 41.429
+  },
+  {
+    "case": 1198,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 40.937,
+    "wall_after": 85.595
+  },
+  {
+    "case": 1199,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.218,
+    "wall_after": 40.438
+  },
+  {
+    "case": 1200,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.867,
+    "wall_after": 88.253
+  },
+  {
+    "case": 1201,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.342,
+    "wall_after": 41.608
+  },
+  {
+    "case": 1202,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.929,
+    "wall_after": 0.945
+  },
+  {
+    "case": 1203,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.83,
+    "wall_after": 0.803
+  },
+  {
+    "case": 1204,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.053,
+    "wall_after": 41.372
+  },
+  {
+    "case": 1205,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.26,
+    "wall_after": 41.367
+  },
+  {
+    "case": 1206,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.773,
+    "wall_after": 41.602
+  },
+  {
+    "case": 1207,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.979,
+    "wall_after": 41.293
+  },
+  {
+    "case": 1208,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.488,
+    "wall_after": 0.943
+  },
+  {
+    "case": 1209,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.816,
+    "wall_after": 40.723
+  },
+  {
+    "case": 1210,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 0.73,
+    "wall_after": 1.682
+  },
+  {
+    "case": 1211,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.74,
+    "wall_after": 41.221
+  },
+  {
+    "case": 1212,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.076,
+    "wall_after": 81.585
+  },
+  {
+    "case": 1213,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.281,
+    "wall_after": 41.539
+  },
+  {
+    "case": 1214,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 40.672,
+    "wall_after": 86.97
+  },
+  {
+    "case": 1215,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 0.732,
+    "wall_after": 41.399
+  },
+  {
+    "case": 1216,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.864,
+    "wall_after": 41.63
+  },
+  {
+    "case": 1217,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.046,
+    "wall_after": 83.267
+  },
+  {
+    "case": 1218,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 25.848,
+    "wall_after": 52.123
+  },
+  {
+    "case": 1219,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 41.206,
+    "wall_after": 83.653
+  },
+  {
+    "case": 1220,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.24,
+    "wall_after": 82.591
+  },
+  {
+    "case": 1221,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.846,
+    "wall_after": 80.655
+  },
+  {
+    "case": 1222,
+    "prediction": "service-5",
+    "decision": "regression_observed",
+    "wall_before": 1.098,
+    "wall_after": 41.582
+  },
+  {
+    "case": 1223,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.773,
+    "wall_after": 41.494
+  },
+  {
+    "case": 1224,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.804,
+    "wall_after": 47.634
+  },
+  {
+    "case": 1225,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 1.497,
+    "wall_after": 1.25
+  },
+  {
+    "case": 1226,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.505,
+    "wall_after": 0.765
+  },
+  {
+    "case": 1227,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.852,
+    "wall_after": 81.925
+  },
+  {
+    "case": 1228,
+    "prediction": "service-7",
+    "decision": "regression_observed",
+    "wall_before": 1.003,
+    "wall_after": 83.922
+  },
+  {
+    "case": 1229,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.299,
+    "wall_after": 52.299
+  },
+  {
+    "case": 1230,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 1.003,
+    "wall_after": 41.515
+  },
+  {
+    "case": 1231,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 40.616,
+    "wall_after": 41.758
+  },
+  {
+    "case": 1232,
+    "prediction": "service-3",
+    "decision": "regression_observed",
+    "wall_before": 1.282,
+    "wall_after": 53.179
+  },
+  {
+    "case": 1233,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.943,
+    "wall_after": 41.107
+  },
+  {
+    "case": 1234,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.084,
+    "wall_after": 51.527
+  },
+  {
+    "case": 1235,
+    "prediction": "service-4",
+    "decision": "regression_observed",
+    "wall_before": 0.867,
+    "wall_after": 41.606
+  },
+  {
+    "case": 1236,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.155,
+    "wall_after": 42.038
+  },
+  {
+    "case": 1237,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.245,
+    "wall_after": 54.209
+  },
+  {
+    "case": 1238,
+    "prediction": null,
+    "decision": "no_threshold_regression_observed",
+    "wall_before": 41.362,
+    "wall_after": 41.623
+  },
+  {
+    "case": 1239,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.851,
+    "wall_after": 41.314
+  },
+  {
+    "case": 1240,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.988,
+    "wall_after": 81.707
+  },
+  {
+    "case": 1241,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.972,
+    "wall_after": 52.631
+  },
+  {
+    "case": 1242,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.011,
+    "wall_after": 43.382
+  },
+  {
+    "case": 1243,
+    "prediction": "service-2",
+    "decision": "regression_observed",
+    "wall_before": 0.925,
+    "wall_after": 91.627
+  },
+  {
+    "case": 1244,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 6.333,
+    "wall_after": 86.466
+  },
+  {
+    "case": 1245,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 1.251,
+    "wall_after": 81.039
+  },
+  {
+    "case": 1246,
+    "prediction": "service-0",
+    "decision": "regression_observed",
+    "wall_before": 0.823,
+    "wall_after": 82.336
+  },
+  {
+    "case": 1247,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 1.665,
+    "wall_after": 41.337
+  },
+  {
+    "case": 1248,
+    "prediction": "service-6",
+    "decision": "regression_observed",
+    "wall_before": 0.815,
+    "wall_after": 41.767
+  },
+  {
+    "case": 1249,
+    "prediction": "service-1",
+    "decision": "regression_observed",
+    "wall_before": 1.258,
+    "wall_after": 52.185
+  }
+]
